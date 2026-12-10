@@ -100,6 +100,138 @@ details.more>summary:hover{background:var(--soft)}
 details.more>summary:focus-visible{outline:2px solid var(--limeText);outline-offset:2px}
 .more-body{padding:4px 20px 20px}
 .more-body h3:first-child{border-top:0;padding-top:0;margin-top:20px}
+
+/* ---- visuals ---- */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:900px;margin:26px auto 0}
+.stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px 10px}
+.stats b{display:block;font-size:clamp(28px,3.2vw,38px);font-weight:800;color:var(--lime);line-height:1.1}
+.stats span{font-size:13px;color:#d5dde2;font-weight:600}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0}
+.pillars>div{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--soft)}
+.pillars h5{margin:0;background:var(--olive);color:#fff;font-size:15.5px;font-weight:800;padding:12px 16px;line-height:1.3}
+.pillars h5 i{font-style:normal;display:inline-block;width:24px;height:24px;border-radius:50%;background:var(--lime);color:#111;text-align:center;line-height:24px;font-size:12.5px;margin-right:8px}
+.pillars ul{list-style:none;margin:0;padding:12px 14px;display:grid;gap:8px}
+.pillars li{margin:0;background:#fff;border:1px solid var(--line);border-left:4px solid var(--lime);border-radius:8px;padding:8px 10px;font-size:14px;font-weight:600;line-height:1.35}
+.pillars li small{display:block;font-weight:500;color:var(--mute);font-size:12.5px}
+@media(max-width:820px){.pillars{grid-template-columns:1fr}}
+.chain{display:flex;align-items:stretch;gap:0;margin:16px 0 6px;overflow-x:auto;padding-bottom:4px}
+.chain>div{flex:1 1 0;min-width:118px;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 12px 10px;position:relative;text-align:center}
+.chain>div+div{margin-left:26px}
+.chain>div+div::before{content:"";position:absolute;left:-22px;top:50%;width:18px;height:2px;background:var(--limeText)}
+.chain>div+div::after{content:"";position:absolute;left:-8px;top:calc(50% - 5px);border:5px solid transparent;border-left:6px solid var(--limeText)}
+.chain small{display:block;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--limeText)}
+.chain b{display:block;font-size:14.5px;line-height:1.3;margin-top:2px}
+.chain span{display:block;font-size:12.5px;color:var(--mute);margin-top:2px}
+.chain>div.hot{background:#000;border-color:#000}.chain>div.hot b{color:#fff}.chain>div.hot small{color:var(--lime)}.chain>div.hot span{color:#cbd5db}
+.vcap{font-size:13.5px;color:var(--mute);margin:4px 0 14px}
+.hubd{margin:18px 0 8px}
+.hubd .core{background:#000;color:#fff;border-radius:14px;padding:14px 18px;text-align:center;max-width:520px;margin:0 auto}
+.hubd .core b{display:block;font-size:17px}.hubd .core span{font-size:13.5px;color:#cbd5db}
+.hubd .core em{font-style:normal;color:var(--lime);font-weight:800}
+.hubd .stem{width:2px;height:18px;background:var(--limeText);margin:0 auto}
+.hubd .bar{height:2px;background:var(--limeText);margin:0 12.5%}
+.hubd .spokes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.hubd .spokes>div{position:relative;padding-top:18px;text-align:center}
+.hubd .spokes>div::before{content:"";position:absolute;top:0;left:50%;width:2px;height:18px;background:var(--limeText)}
+.hubd .spokes p{margin:0;background:var(--soft);border:1px solid var(--line);border-top:4px solid var(--lime);border-radius:10px;padding:10px 8px;font-size:13.5px;line-height:1.35}
+.hubd .spokes p b{display:block;font-size:14.5px}
+@media(max-width:700px){.hubd .bar,.hubd .spokes>div::before{display:none}.hubd .spokes{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:10px}.hubd .spokes>div{padding-top:0}}
+.chan{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0}
+.chan>div{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}
+.chan h5{margin:0 0 6px;font-size:15.5px;font-weight:800;display:flex;align-items:center;gap:8px}
+.chan h5 i{font-style:normal;width:28px;height:28px;border-radius:8px;background:var(--olive);color:var(--lime);display:inline-grid;place-items:center;font-size:13px;font-weight:800;flex:none}
+.chan p{margin:0 0 8px;font-size:14px;line-height:1.45}
+.chan .m{font-size:12.5px;color:var(--limeText);font-weight:700;border-top:1px solid var(--line);padding-top:8px;margin:0}
+@media(max-width:900px){.chan{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.chan{grid-template-columns:1fr}}
+.bda{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:2px 0}
+.bda>div{background:#fff;border:1px solid var(--line);padding:10px 12px;font-size:14px;line-height:1.4}
+.bda>div:first-child{border-radius:10px 0 0 10px}.bda>div:last-child{border-radius:0 10px 10px 0}
+.bda>div+div{border-left:0}
+.bda small{display:block;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#111;background:var(--lime);border-radius:99px;padding:2px 9px;width:max-content;margin-bottom:6px}
+@media(max-width:640px){.bda{grid-template-columns:1fr}.bda>div,.bda>div:first-child,.bda>div:last-child{border-radius:0;border-left:1px solid var(--line)}.bda>div+div{border-top:0}}
+.find4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0}
+.find4>div{background:#000;color:#cbd5db;border-radius:12px;padding:16px;font-size:14px;line-height:1.45}
+.find4 i{font-style:normal;display:block;font-size:26px;font-weight:800;color:var(--lime);line-height:1;margin-bottom:8px}
+.find4 b{display:block;color:#fff;font-size:15.5px;margin-bottom:6px;line-height:1.3}
+@media(max-width:900px){.find4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.find4{grid-template-columns:1fr}}
+.road{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:16px 0 8px;position:relative}
+.road::before{content:"";position:absolute;left:4%;right:4%;top:17px;height:3px;background:var(--line);z-index:0}
+.road>div{position:relative;z-index:1;text-align:center;font-size:13px;line-height:1.35}
+.road i{font-style:normal;display:block;width:36px;height:36px;margin:0 auto 8px;border-radius:50%;background:var(--olive);color:var(--lime);font-weight:800;line-height:36px;font-size:15px;border:3px solid #fff;box-shadow:0 0 0 2px var(--olive)}
+.road>div.now i{background:var(--lime);color:#111;box-shadow:0 0 0 2px var(--limeText)}
+.road b{display:block;font-size:13.5px}
+.road small{display:block;color:var(--limeText);font-weight:800;font-size:11px;letter-spacing:.04em;text-transform:uppercase;margin-top:3px}
+@media(max-width:760px){.road{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:16px}.road::before{display:none}}
+.build{display:grid;grid-template-columns:1fr 60px minmax(0,.8fr);align-items:center;margin:16px 0}
+.build .src{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.build .src div{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:13.5px;line-height:1.3}
+.build .src b{display:block;font-size:14px}
+.build .src span{color:var(--limeText);font-weight:700;font-size:12px}
+.build .arr{text-align:center;font-size:30px;color:var(--limeText);font-weight:800}
+.build .out{background:#000;color:#cbd5db;border-radius:14px;padding:16px 18px;font-size:13.5px}
+.build .out b{display:block;color:#fff;font-size:17px;margin-bottom:8px}
+.build .out ol{margin:0;padding-left:20px}.build .out li{margin-bottom:3px}.build .out li::marker{color:var(--lime);font-weight:800}
+@media(max-width:820px){.build{grid-template-columns:1fr}.build .arr{transform:rotate(90deg);margin:6px 0}}
+.stairs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-items:end;margin:18px 0 8px}
+.stairs>div{border-radius:12px 12px 4px 4px;padding:12px;font-size:13px;line-height:1.35;color:#111;display:flex;flex-direction:column}
+.stairs small{font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;opacity:.75}
+.stairs b{font-size:15px;margin:2px 0 6px;line-height:1.25}
+.stairs span{font-size:12.5px}
+.stairs em{font-style:normal;margin-top:auto;padding-top:8px;font-weight:700;font-size:12.5px;border-top:1px solid rgba(0,0,0,.15)}
+.stairs .s1{min-height:150px;background:#eef3c6}.stairs .s2{min-height:190px;background:#dfe98f}.stairs .s3{min-height:230px;background:var(--lime)}
+.stairs .s4{min-height:270px;background:#5d6b3a;color:#fff}.stairs .s5{min-height:310px;background:var(--olive);color:#fff}
+.stairs .s4 em,.stairs .s5 em{border-color:rgba(255,255,255,.25)}
+.stairs .s5 small,.stairs .s4 small{color:var(--lime);opacity:1}
+@media(max-width:760px){.stairs{grid-template-columns:1fr}.stairs>div{min-height:0!important;border-radius:12px}.stairs .s1{margin-right:40%}.stairs .s2{margin-right:30%}.stairs .s3{margin-right:20%}.stairs .s4{margin-right:10%}.stairs{display:flex;flex-direction:column-reverse}}
+.score{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px;margin:12px 0 4px}
+.score th{background:#000;color:var(--lime);font-size:11px;padding:10px 6px;text-align:center;vertical-align:bottom;line-height:1.2}
+.score th:first-child{text-align:left;padding-left:12px}
+.score td{padding:7px 6px;text-align:center;border-bottom:1px solid var(--line);background:#fff!important}
+.score td:first-child{text-align:left;padding-left:12px;font-weight:700;white-space:nowrap}
+.score td:first-child small{display:block;font-weight:500;color:var(--mute);font-size:11.5px}
+.dot{display:inline-block;width:22px;height:22px;border-radius:50%;line-height:22px;font-size:12px;font-weight:800}
+.dot.g{background:#c7d644;color:#111}.dot.a{background:#f3d36b;color:#5a4300}.dot.r{background:#e46b5e;color:#fff}.dot.n{background:var(--line);color:var(--mute)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mute);margin:6px 0 14px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.funnel{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:14px 0}
+.funnel>div{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 8px;text-align:center;font-size:12.5px;line-height:1.3;position:relative}
+.funnel>div b{display:block;font-size:14px;color:#fff;background:var(--olive);border-radius:6px;padding:4px 2px;margin:-2px -2px 8px}
+.funnel>div:nth-child(n+4) b{background:#000}
+.funnel .fill{display:block;margin:8px 0 0;padding:3px 4px;font-size:11px}
+@media(max-width:900px){.funnel{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:520px){.funnel{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.leads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.leads>div{border:1px solid var(--line);border-left:5px solid var(--lime);border-radius:12px;padding:14px 16px;background:#fff}
+.leads small{display:block;font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--limeText);margin-bottom:4px}
+.leads q{display:block;font-size:15.5px;font-weight:600;line-height:1.45;quotes:"\201C" "\201D"}
+@media(max-width:640px){.leads{grid-template-columns:1fr}}
+.tl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:18px 0 0}
+.tl div{height:12px;background:var(--lime)}.tl div:nth-child(2){background:#9fb02f}.tl div:nth-child(3){background:var(--olive)}
+.tl div:first-child{border-radius:99px 0 0 99px}.tl div:last-child{border-radius:0 99px 99px 0}
+.tlx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));font-size:12px;font-weight:800;color:var(--mute);margin:4px 0 0}
+.tlx span:nth-child(2){text-align:center}.tlx span:nth-child(3){text-align:right}
+.kgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0}
+.kgrid>div{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--soft)}
+.kgrid h5{margin:0 0 8px;font-size:12.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#111;background:var(--lime);display:inline-block;padding:3px 10px;border-radius:99px}
+.kgrid ul{list-style:none;margin:0;padding:0}
+.kgrid li{font-size:13.5px;line-height:1.35;padding:4px 0;border-top:1px solid var(--line);margin:0}
+.kgrid li:first-child{border-top:0}
+.kgrid li b{color:var(--limeText)}
+@media(max-width:900px){.kgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.kgrid{grid-template-columns:1fr}}
+ul.qf{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ul.qf li{margin:0;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.45;background:#fff}
+ul.qf li.urg{border:1.5px solid #e46b5e;background:#fff5f4}
+ul.qf li.urg strong::before{content:"URGENT";display:inline-block;background:#e46b5e;color:#fff;font-size:10.5px;letter-spacing:.05em;padding:2px 7px;border-radius:99px;margin-right:6px;vertical-align:1px}
+@media(max-width:700px){ul.qf{grid-template-columns:1fr}}
+.wk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:14px 0}
+.wk>div{background:var(--soft);border:1px solid var(--line);border-top:4px solid var(--lime);border-radius:12px;padding:12px;font-size:13.5px;line-height:1.4}
+.wk b{display:block;font-size:14.5px;margin-bottom:4px}
+@media(max-width:900px){.wk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.wk{grid-template-columns:1fr}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head><body>
@@ -109,33 +241,17 @@ details.more>summary:focus-visible{outline:2px solid var(--limeText);outline-off
 <h1>Option Pit: <em>Full Audit</em></h1>
 <p class="big">The detail behind the Product Marketing &amp; Growth Plan: every initiative, all twelve order forms, the full Voz case study, the KPI dashboard, the first 90 days and the quick fixes.</p>
 <p>For the follow-up conversation, not for sending. Recheck every date and figure against the live pages before sharing any of it.</p>
+<div class="stats"><div><b>12</b><span>order forms reviewed</span></div><div><b>7</b><span>initiatives</span></div><div><b>6</b><span>fixes, ranked by payoff</span></div><div><b>20</b><span>quick fixes</span></div></div>
 <ol class="parts"><li><a href="#priorities"><small>Detail A</small><strong>Detailed initiatives</strong>The seven initiatives behind the three priorities, grouped by priority.</a></li><li><a href="#audit"><small>Detail B</small><strong>The audit and the Voz case study</strong>Six fixes, all twelve order forms one by one, and the full Voz breakdown.</a></li><li><a href="#kpis"><small>Detail C</small><strong>The KPI dashboard</strong>The full set of daily and weekly metrics, by area.</a></li><li><a href="#first90"><small>Detail D</small><strong>The first 90 days</strong>How I'd start: learn and fix, launch the first tests, then scale what works.</a></li><li><a href="#appendix"><small>Detail E</small><strong>Quick fixes and open questions</strong>Small corrections, open questions and the pre-send checklist.</a></li></ol>
 <a class="backlink" href="https://gregbafitis.github.io/Option-Pit-PMM/" target="_blank" rel="noopener">Back to the plan</a>
 </div></header>
 <main><section class="sec"><p class="kicker">Detail A</p><h2 id="priorities">Detailed initiatives</h2>
 <p>These are the initiatives behind the three priorities above, grouped as components of each priority rather than seven separate projects.</p>
-<div class="scroll"><table class="stack">
-<thead>
-<tr>
-<th>Priority</th>
-<th>Initiatives</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1. Positioning and the customer journey</td>
-<td>0DTE as a potential flagship (1), the Ticker Highlight Show as the front end (2), Capitol Gains (3)</td>
-</tr>
-<tr>
-<td>2. Conversion and retention</td>
-<td>The order form template, onboarding and product messaging, covered under Six fixes in Detail B</td>
-</tr>
-<tr>
-<td>3. Media and acquisition</td>
-<td>Lead gen channels (4), a segment producer (5), analyst media training (6), the traditional VSL test (7)</td>
-</tr>
-</tbody>
-</table></div>
+<div class="pillars">
+<div><h5><i>1</i>Positioning and the customer journey</h5><ul><li>0DTE as a potential flagship<small>Initiative 1</small></li><li>The Ticker Highlight Show as the front end<small>Initiative 2</small></li><li>Capitol Gains<small>Initiative 3</small></li></ul></div>
+<div><h5><i>2</i>Conversion and retention</h5><ul><li>One order form template<small>Fix 3 in Detail B</small></li><li>Onboarding<small>Fix 3 in Detail B</small></li><li>Product messaging<small>Fixes 1, 4 and 5 in Detail B</small></li></ul></div>
+<div><h5><i>3</i>Media and acquisition</h5><ul><li>Lead gen channels<small>Initiative 4</small></li><li>A segment producer<small>Initiative 5</small></li><li>Analyst media training<small>Initiative 6</small></li><li>The traditional VSL test<small>Initiative 7</small></li></ul></div>
+</div>
 <p>Six of the seven came from our conversations, starting with 0DTE as a potential flagship; one, the Ticker Highlight Show as the front end, came from the audit and is a hypothesis to test against the numbers. For each: what it's for, what I'd build, how I'd measure it, and what I'd need to confirm first.</p>
 <h3>1. Build out 0DTE, a potential flagship</h3>
 <dl class="spec">
@@ -152,6 +268,8 @@ details.more>summary:focus-visible{outline:2px solid var(--limeText);outline-off
 <dt>Measure</dt><dd>0DTE Daily signups, free-to-paid conversion, monthly-to-annual upgrades, renewals.</dd>
 <dt>Need from you</dt><dd><span class="fill">FILL IN: member count, and what a full build-out looks like (more members, new tiers, an XSP entry offer, or something else).</span></dd>
 </dl>
+<div class="chain"><div><small>Free</small><b>0DTE Daily</b><span>Licia's daily signal</span></div><div><small>First purchase</small><b>Cash Zone tutorials</b><span>Low-priced</span></div><div class="hot"><small>Monthly</small><b>0DTE</b><span>$299 a month</span></div><div class="hot"><small>Annual</small><b>0DTE</b><span>$2,999, saves $589</span></div><div><small>Premium</small><b>Trader X</b><span>Top tier</span></div></div>
+<p class="vcap">The 0DTE ladder: each step is the natural next purchase from the one before.</p>
 
 <h3>2. Build the front end with the Ticker Highlight Show</h3>
 <dl class="spec">
@@ -172,6 +290,9 @@ details.more>summary:focus-visible{outline:2px solid var(--limeText);outline-off
 <dt>Background</dt><dd>At NXT Wave I ran this model: a $49 against $79 price test that $79 won, and a $219 back end that 19.7% of front-end buyers took.</dd>
 <dt>Need from you</dt><dd><span class="fill">FILL IN: paying members today, monthly churn, how many upgrade and to which services, and whether anyone tracks which traders' picks drive the most engagement.</span></dd>
 </dl>
+<div class="hubd"><div class="core"><b>Ticker Highlight Show</b><span><em>$49 a month</em> · five traders · every trade on the record</span></div><div class="stem"></div><div class="bar"></div>
+<div class="spokes"><div><p><b>Mark's call</b>0DTE first, then Delta Strike</p></div><div><p><b>Licia's call</b>Option Shopper</p></div><div><p><b>Andrew's call</b>Weekly Profit Cycles or Ripzone</p></div><div><p><b>Hans's call</b>Turbo Income</p></div></div></div>
+<p class="vcap">The front door: each closeout alert introduces the service of the trader who made the call.</p>
 
 <h3>3. Market Frank's service, Capitol Gains, properly</h3>
 <dl class="spec">
@@ -192,38 +313,12 @@ details.more>summary:focus-visible{outline:2px solid var(--limeText);outline-off
 <dl class="spec">
 <dt>Objective</dt><dd>More leads from more than one channel, each with its own cost and conversion numbers.</dd>
 </dl>
-
-<div class="scroll"><table class="stack">
-<thead>
-<tr>
-<th>Channel</th>
-<th>What I'd build</th>
-<th>Measure</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Webinars</td>
-<td>One template and a calendar to get from 1.5 to 2 a month, each with a registration page, reminders and a replay sequence</td>
-<td>Registrations, show-up rate, sales per attendee</td>
-</tr>
-<tr>
-<td>Short-form VSLs</td>
-<td>60 to 90 second videos, each built on one lead, cut from long promos and live sessions</td>
-<td>Cost per lead, click-through, conversion by lead</td>
-</tr>
-<tr>
-<td>Tripwires</td>
-<td>A low-priced first purchase offered right after signup, like the $49-a-month Ticker Highlight Show trade</td>
-<td>Take rate, upgrade rate within 90 days</td>
-</tr>
-<tr>
-<td>YouTube ads</td>
-<td>Ads built from the best clips, plus retargeting for site visitors who didn't sign up</td>
-<td>Cost per lead, view rate, leads by video</td>
-</tr>
-</tbody>
-</table></div>
+<div class="chan">
+<div><h5><i>W</i>Webinars</h5><p>One template and a calendar to get from 1.5 to 2 a month, each with a registration page, reminders and a replay sequence</p><p class="m">Registrations, show-up rate, sales per attendee</p></div>
+<div><h5><i>S</i>Short-form VSLs</h5><p>60 to 90 second videos, each built on one lead, cut from long promos and live sessions</p><p class="m">Cost per lead, click-through, conversion by lead</p></div>
+<div><h5><i>T</i>Tripwires</h5><p>A low-priced first purchase offered right after signup, like the $49-a-month Ticker Highlight Show trade</p><p class="m">Take rate, upgrade rate within 90 days</p></div>
+<div><h5><i>Y</i>YouTube ads</h5><p>Ads built from the best clips, plus retargeting for site visitors who didn't sign up</p><p class="m">Cost per lead, view rate, leads by video</p></div>
+</div>
 <dl class="spec">
 <dt>Need from you</dt><dd><span class="fill">FILL IN: current ad spend by channel and the cost-per-lead target.</span></dd>
 </dl>
@@ -231,11 +326,7 @@ details.more>summary:focus-visible{outline:2px solid var(--limeText);outline-off
 <h3>5. A segment producer for the free shows</h3>
 <dl class="spec">
 <dt>Objective</dt><dd>Give the analysts more time to prepare, and make every free show feed lead gen.</dd>
-<dt>What I'd build</dt><dd><ul>
-<li><b>Before the show:</b> a run of show for each episode, segment topics, charts and graphics ready ahead of time, and guests booked.</li>
-<li><b>During:</b> keep the show on time and flag moments worth clipping.</li>
-<li><b>After:</b> clips, a short write-up and an email to the free list.</li>
-</ul></dd>
+<dt>What I'd build</dt><dd><div class="bda"><div><small>Before</small>A run of show for each episode, segment topics, charts and graphics ready ahead of time, and guests booked.</div><div><small>During</small>Keep the show on time and flag moments worth clipping.</div><div><small>After</small>Clips, a short write-up and an email to the free list.</div></div></dd>
 <dt>Measure</dt><dd>Prep time per analyst, episodes on schedule, clips per show, leads per show.</dd>
 <dt>Background</dt><dd>This is the work I did as a producer at Stansberry Research.</dd>
 <dt>Need from you</dt><dd><span class="fill">FILL IN: which free shows, how often they run, and who preps them now.</span></dd>
@@ -262,23 +353,31 @@ details.more>summary:focus-visible{outline:2px solid var(--limeText);outline-off
 
 </section><section class="sec"><p class="kicker">Detail B</p><h2 id="audit">The audit and the Voz case study</h2>
 <p>I walked OptionPit.com as a new prospect would, then went through the order form for every product on the services page and compared each one with how the services page describes it: twelve order forms in all. Four things shaped what I found.</p>
-<ul>
-<li><strong>The best proof is on the wrong page.</strong> The services page and the Ticker Highlight Show publish real records, losers included. Most order forms leave that proof out and run older, hotter copy instead.</li>
-<li><strong>The pages disagree with each other.</strong> Two checkouts I saw showed more than the advertised price, and win rates, deliverables and team details change from page to page. Each mismatch is a likely refund or dispute.</li>
-<li><strong>Lead capture breaks first.</strong> I signed up for the free newsletter three times and never got a confirmation email, and most newsletter pages have no signup at all.</li>
-<li><strong>The Voz promo changed my read.</strong> I first saw it as the best marketing on the site. Learning on our calls that it hasn't performed shifted my focus. Without the funnel data I can't say why; my working hypothesis is that the structure around the video matters more than the production, which the data would confirm or rule out.</li>
-</ul>
+<div class="find4">
+<div><i>1</i><b>The best proof is on the wrong page.</b>The services page and the Ticker Highlight Show publish real records, losers included. Most order forms leave that proof out and run older, hotter copy instead.</div>
+<div><i>2</i><b>The pages disagree with each other.</b>Two checkouts I saw showed more than the advertised price, and win rates, deliverables and team details change from page to page. Each mismatch is a likely refund or dispute.</div>
+<div><i>3</i><b>Lead capture breaks first.</b>I signed up for the free newsletter three times and never got a confirmation email, and most newsletter pages have no signup at all.</div>
+<div><i>4</i><b>The Voz promo changed my read.</b>I first saw it as the best marketing on the site. Learning on our calls that it hasn't performed shifted my focus. Without the funnel data I can't say why; my working hypothesis is that the structure around the video matters more than the production, which the data would confirm or rule out.</div>
+</div>
 <h3>What's working</h3>
-<ul>
-<li><strong>CRT and open results.</strong> The Ticker Highlight Show page publishes all 81 trades since February 2025, all 26 losers included, and says "most trades don't do that" about its best win. That honesty is the brand's edge, and it sells.</li>
-<li><strong>Live access to the traders.</strong> Hours of live video every day, a live trading room and community chat. Few competitors can match it, and it's the raw material for more content.</li>
-<li><strong>The services page.</strong> The most thorough page on the site.</li>
-<li><strong>Two order forms worth copying.</strong> Weekly Profit Cycles is clean, with a choice to call or check out. Game Plan opens with a short video from Olivia and a clear list of what members get.</li>
-<li><strong>Trust offers.</strong> The 7-day free trial and a human phone line on the order forms lower the risk of a first purchase.</li>
-</ul>
+<div class="wk">
+<div><b>CRT and open results</b>The Ticker Highlight Show page publishes all 81 trades since February 2025, all 26 losers included, and says "most trades don't do that" about its best win. That honesty is the brand's edge, and it sells.</div>
+<div><b>Live access to the traders</b>Hours of live video every day, a live trading room and community chat. Few competitors can match it, and it's the raw material for more content.</div>
+<div><b>The services page</b>The most thorough page on the site.</div>
+<div><b>Two order forms worth copying</b>Weekly Profit Cycles is clean, with a choice to call or check out. Game Plan opens with a short video from Olivia and a clear list of what members get.</div>
+<div><b>Trust offers</b>The 7-day free trial and a human phone line on the order forms lower the risk of a first purchase.</div>
+</div>
 <div class="fill">FILL IN: anything Hannah, Mark or Bret flagged as working well that I missed.</div>
 
 <h3>Six fixes, in order of payoff</h3>
+<div class="road">
+<div class="now"><i>1</i><b>Fix what breaks trust</b><small>This week</small></div>
+<div class="now"><i>2</i><b>Plug the lead leaks</b><small>First two weeks</small></div>
+<div><i>3</i><b>One order form template</b><small>Weeks 2 to 6</small></div>
+<div><i>4</i><b>Every promo matches CRT</b><small>Then</small></div>
+<div><i>5</i><b>A ladder from free to premium</b><small>Then</small></div>
+<div><i>6</i><b>A production engine</b><small>Then</small></div>
+</div>
 <h4>1. Fix what breaks trust, once confirmed (this week)</h4>
 <p>These come from the pages and checkouts as I captured them. Each needs confirming on the live, customer-facing page first.</p>
 <div class="scroll"><table class="stack">
@@ -348,55 +447,32 @@ details.more>summary:focus-visible{outline:2px solid var(--limeText);outline-off
 
 <h4>3. One order form template, built from what already works (weeks 2 to 6)</h4>
 <p>Every order form is built differently today. The best version already exists in pieces across the site:</p>
-<ul>
-<li><strong>The record from the Ticker Highlight Show:</strong> every trade, losers included, with the period and sample size shown and the hypothetical clearly labeled, verified and approved by compliance before use. The Ceres Club's stat tiles are the best way to summarize it.</li>
-<li><strong>The value stack from Ripzone:</strong> every deliverable listed with a price, adding up to the anchor.</li>
-<li><strong>The video from Game Plan:</strong> a short video from the trader at the top.</li>
-<li><strong>The onboarding from Weekly Profit Cycles:</strong> a new-member session and a getting-started class.</li>
-<li><strong>The plans from Weekly Profit Cycles and 0DTE:</strong> a lower-commitment plan beside annual, with the annual savings shown.</li>
-<li><strong>The terms from Turbo Income and the 14-day forms:</strong> one guarantee, stated the same way everywhere and written into the checkout terms.</li>
-</ul>
+<div class="build">
+<div class="src">
+<div><span>Ticker Highlight Show</span><b>The record</b>Every trade, losers included</div>
+<div><span>The Ceres Club</span><b>Stat tiles</b>The best summary of a record</div>
+<div><span>Ripzone</span><b>The value stack</b>Every deliverable, priced</div>
+<div><span>Game Plan</span><b>The video</b>A short video from the trader</div>
+<div><span>Weekly Profit Cycles</span><b>Onboarding</b>A new-member session and class</div>
+<div><span>Weekly Profit Cycles and 0DTE</span><b>The plans</b>A lower-commitment plan beside annual</div>
+<div><span>Turbo Income and the 14-day forms</span><b>The terms</b>One guarantee, written into checkout</div>
+</div>
+<div class="arr">&rarr;</div>
+<div class="out"><b>One order form template</b><ol><li>Trader video</li><li>Verified record and stat tiles</li><li>Priced value stack</li><li>Plans side by side, annual savings shown</li><li>Onboarding for new members</li><li>One guarantee, in the checkout terms</li></ol></div>
+</div>
+<p class="vcap">Every performance figure shown with its period and sample size, the hypothetical clearly labeled, verified and approved by compliance before use.</p>
 <p>Build the template once, apply it to every product, and A/B test the layout: checkout beside the copy, as on Delta Strike, against checkout at the end of the letter, as on Trade To Close. Measure: order-form conversion by product and by layout.</p>
 <h4>4. Make every promo match CRT</h4>
 <p>Some promos pull against the honest style that sells on the Ticker Highlight Show page: "The $200 a Day Trading Blueprint" on 0DTE, a guaranteed 50% profit on the Fed trade, "$500 to $1,500 per trade in minutes," "multiply your wealth 32X in a year" on Game Plan, "2.5X your wealth" on the Ceres Club, and "Washington's Secrets" on Capitol Gains, which also suggests inside information. Bringing those in line with CRT protects the brand and lowers compliance risk. Measure: refund rate by offer, now 10 to 12% overall.</p>
 <h4>5. A clear ladder from free to premium</h4>
 <p>The products exist; I don't yet see a defined path between them. The audit suggests what the ladder could be:</p>
-<div class="scroll"><table class="stack">
-<thead>
-<tr>
-<th>Tier</th>
-<th>Products</th>
-<th>Its job</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Free</td>
-<td>The trader newsletters (0DTE Daily, Power Moves, Option Pit Income and others) and the free Ticker Highlight Show</td>
-<td>Capture the email and match the reader to a trader</td>
-</tr>
-<tr>
-<td>Front end</td>
-<td>The Ticker Highlight Show at $49 a month; Special Situations as the event-driven promo</td>
-<td>First purchase across the whole desk</td>
-</tr>
-<tr>
-<td>Potential flagship</td>
-<td>0DTE, at $299 a month or $2,999 a year</td>
-<td>The first upgrade, and the service the marketing points to first</td>
-</tr>
-<tr>
-<td>Core</td>
-<td>Delta Strike, Ripzone, Option Shopper, Trade To Close and Game Plan, Turbo Income, Weekly Profit Cycles, Capitol Gains</td>
-<td>One trader's style, sold on that trader's record</td>
-</tr>
-<tr>
-<td>Premium</td>
-<td>The Ceres Club and Trader X</td>
-<td>Highest-value members</td>
-</tr>
-</tbody>
-</table></div>
+<div class="stairs">
+<div class="s1"><small>Free</small><b>Trader newsletters and the free show</b><span>0DTE Daily, Power Moves, Option Pit Income and others, plus the free Ticker Highlight Show</span><em>Capture the email and match the reader to a trader</em></div>
+<div class="s2"><small>Front end</small><b>Ticker Highlight Show, $49</b><span>Special Situations as the event-driven promo</span><em>First purchase across the whole desk</em></div>
+<div class="s3"><small>Potential flagship</small><b>0DTE</b><span>$299 a month or $2,999 a year</span><em>The first upgrade, and the service the marketing points to first</em></div>
+<div class="s4"><small>Core</small><b>One trader's style</b><span>Delta Strike, Ripzone, Option Shopper, Trade To Close and Game Plan, Turbo Income, Weekly Profit Cycles, Capitol Gains</span><em>Sold on that trader's record</em></div>
+<div class="s5"><small>Premium</small><b>The Ceres Club and Trader X</b><span>The top of the lineup</span><em>Highest-value members</em></div>
+</div>
 <p>Each free newsletter can point to its writer's service, while Ticker Highlight Show trades can introduce the trader behind each recommendation. A 30 to 90 day upgrade sequence would give us a way to test whether that creates a measurable path to higher-value memberships. Measure: front-end-to-flagship and front-end-to-core upgrade rates within 90 days.</p>
 <h4>6. A production engine for the creative bottleneck</h4>
 <p>Clip the live sessions (three to five moments a week per trader), run webinars from one template and calendar, and reuse winning webinars as evergreen VSLs and order-page videos.</p>
@@ -405,6 +481,9 @@ details.more>summary:focus-visible{outline:2px solid var(--limeText);outline-off
 <h3>Order form audit</h3>
 <p>I went through the order form for each product and compared it with how the same product is described on the services page.</p>
 <p>A note on the performance figures in this audit: I'm reviewing how results are presented, including whether a published summary matches its own trade table and whether assumptions are disclosed. Whether the underlying trades and methodology hold up is for the company and compliance to substantiate before any figure is used in marketing.</p>
+<div class="scroll"><table class="score"><thead><tr><th>Order form</th><th>Record on the form</th><th>Price matches checkout</th><th>Guarantee stated</th><th>Deliverables clear</th><th>Copy current</th><th>Onboarding</th></tr></thead><tbody><tr><td>Ticker Highlight Show<small>$49 a month</small></td><td><span class="dot g">&#10003;</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot a">~</span></td><td><span class="dot r">&#10007;</span></td></tr><tr><td>0DTE<small>Mark Sebastian</small></td><td><span class="dot r">&#10007;</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot a">~</span></td><td><span class="dot n">?</span></td><td><span class="dot n">?</span></td><td><span class="dot r">&#10007;</span></td></tr><tr><td>Delta Strike<small>Mark Sebastian</small></td><td><span class="dot r">&#10007;</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot r">&#10007;</span></td></tr><tr><td>Ripzone<small>Andrew Giovinazzi</small></td><td><span class="dot r">&#10007;</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot a">~</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot r">&#10007;</span></td></tr><tr><td>Option Shopper<small>Licia Leslie</small></td><td><span class="dot a">~</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot a">~</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot r">&#10007;</span></td></tr><tr><td>Trade To Close<small>Olivia Voz</small></td><td><span class="dot g">&#10003;</span></td><td><span class="dot a">~</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot r">&#10007;</span></td></tr><tr><td>Turbo Income<small>Hans Albrecht</small></td><td><span class="dot a">~</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot a">~</span></td><td><span class="dot a">~</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot r">&#10007;</span></td></tr><tr><td>Weekly Profit Cycles<small>Andrew Giovinazzi</small></td><td><span class="dot r">&#10007;</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot a">~</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot g">&#10003;</span></td></tr><tr><td>The Ceres Club<small>Andrew Giovinazzi</small></td><td><span class="dot a">~</span></td><td><span class="dot a">~</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot r">&#10007;</span></td></tr><tr><td>Capitol Gains<small>Frank and Andrew</small></td><td><span class="dot r">&#10007;</span></td><td><span class="dot a">~</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot a">~</span></td><td><span class="dot r">&#10007;</span></td></tr><tr><td>Special Situations<small>The desk</small></td><td><span class="dot a">~</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot r">&#10007;</span></td></tr><tr><td>Game Plan<small>Olivia Voz</small></td><td><span class="dot a">~</span></td><td><span class="dot a">~</span></td><td><span class="dot n">?</span></td><td><span class="dot g">&#10003;</span></td><td><span class="dot r">&#10007;</span></td><td><span class="dot r">&#10007;</span></td></tr></tbody></table></div>
+<div class="legend"><span><i class="dot g">&#10003;</i>In good shape</span><span><i class="dot a">~</i>Partly, or inconsistent</span><span><i class="dot r">&#10007;</i>Gap</span><span><i class="dot n">?</i>Not checked</span></div>
+<div class="fill">CHECK: these ratings are my read of the notes below. Confirm each cell against the live pages before using this chart.</div>
 <div class="scroll"><table class="stack">
 <thead>
 <tr>
@@ -853,52 +932,7 @@ details.more>summary:focus-visible{outline:2px solid var(--limeText);outline-off
 <p>The production quality is strong, and the promo still hasn't performed. That makes it a useful case study. Without the funnel data I can't say why it underperformed; my working hypothesis is that the structure around the video matters more than the production, and each possible cause can be measured and tested.</p>
 <h4>Breakouts to pull first</h4>
 <p>The biggest drop between two stages shows where to start.</p>
-<div class="scroll"><table class="stack">
-<thead>
-<tr>
-<th>Stage</th>
-<th>Metric</th>
-<th>Number</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Traffic</td>
-<td>Visits by source: house list, affiliates, paid</td>
-<td><span class="fill">FILL IN</span></td>
-</tr>
-<tr>
-<td>Play</td>
-<td>Share of visitors who press play</td>
-<td><span class="fill">FILL IN</span></td>
-</tr>
-<tr>
-<td>Watch</td>
-<td>Watch-through at 25, 50 and 75%</td>
-<td><span class="fill">FILL IN</span></td>
-</tr>
-<tr>
-<td>Offer</td>
-<td>Share of viewers who reach the offer reveal</td>
-<td><span class="fill">FILL IN</span></td>
-</tr>
-<tr>
-<td>Click</td>
-<td>Clicks to the Game Plan order form</td>
-<td><span class="fill">FILL IN</span></td>
-</tr>
-<tr>
-<td>Order</td>
-<td>Order-form conversion and the Silver, Gold and Platinum mix</td>
-<td><span class="fill">FILL IN</span></td>
-</tr>
-<tr>
-<td>After</td>
-<td>Refunds and first renewals</td>
-<td><span class="fill">FILL IN</span></td>
-</tr>
-</tbody>
-</table></div>
+<div class="funnel"><div><b>Traffic</b>Visits by source: house list, affiliates, paid<span class="fill">FILL IN</span></div><div><b>Play</b>Share of visitors who press play<span class="fill">FILL IN</span></div><div><b>Watch</b>Watch-through at 25, 50 and 75%<span class="fill">FILL IN</span></div><div><b>Offer</b>Share of viewers who reach the offer reveal<span class="fill">FILL IN</span></div><div><b>Click</b>Clicks to the Game Plan order form<span class="fill">FILL IN</span></div><div><b>Order</b>Conversion and the Silver, Gold and Platinum mix<span class="fill">FILL IN</span></div><div><b>After</b>Refunds and first renewals<span class="fill">FILL IN</span></div></div>
 <h4>What to keep</h4>
 <ul>
 <li><strong>Production:</strong> on location, B-roll, polished lower-thirds, animations and captions.</li>
@@ -943,12 +977,12 @@ details.more>summary:focus-visible{outline:2px solid var(--limeText);outline-off
 </table></div>
 <h4>Leads to test</h4>
 <p>The first 60 to 90 seconds can change while the rest stays the same, which makes lead tests the cheapest way to lift a VSL.</p>
-<ol>
-<li><strong>Promise:</strong> "If just two minutes of your morning could add six figures to your net worth every year, would you do it?"</li>
-<li><strong>Proof:</strong> "While the S&amp;P moved less than 1% on the day, we made 90% in 25 minutes."</li>
-<li><strong>Proclamation:</strong> "One of the greatest wealth generators Wall Street has ever seen."</li>
-<li><strong>Big idea:</strong> "We're past getting in on the ground floor of AI. Now we need AI to use AI."</li>
-</ol>
+<div class="leads">
+<div><small>Promise</small><q>If just two minutes of your morning could add six figures to your net worth every year, would you do it?</q></div>
+<div><small>Proof</small><q>While the S&amp;P moved less than 1% on the day, we made 90% in 25 minutes.</q></div>
+<div><small>Proclamation</small><q>One of the greatest wealth generators Wall Street has ever seen.</q></div>
+<div><small>Big idea</small><q>We're past getting in on the ground floor of AI. Now we need AI to use AI.</q></div>
+</div>
 <h4>Break it out into a campaign</h4>
 <ul>
 <li><strong>Short-form cuts:</strong> each lead becomes a 60 to 90 second video with its own offer, made for one channel.</li>
@@ -957,51 +991,11 @@ details.more>summary:focus-visible{outline:2px solid var(--limeText);outline-off
 </ul>
 </section><section class="sec"><p class="kicker">Detail C</p><h2 id="kpis">The KPI dashboard</h2>
 <p>What I'd track daily and weekly as PM, by area. The current figures in the table (renewals of 50 to 70%, refunds of 10 to 12%, about 1.5 webinars a month) are as discussed on our calls; I'd confirm their source, period, and whether they're company-wide or by product.</p>
-<div class="scroll"><table class="stack">
-<thead>
-<tr>
-<th>Area</th>
-<th>Daily or weekly KPIs</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Acquisition</td>
-<td>New leads and cost per lead, signup-to-confirmed rate, CPA and EPC by partner, webinar registrations and show-up rate</td>
-</tr>
-<tr>
-<td>Conversion</td>
-<td>Order-form conversion by layout, average order value, upsell take rate, trial-to-paid, sales by franchise</td>
-</tr>
-<tr>
-<td>Video</td>
-<td>Play rate, watch-through to the offer, conversion by lead variant</td>
-</tr>
-<tr>
-<td>Retention</td>
-<td>Renewal rate by product (now 50 to 70%), refund rate by offer (now 10 to 12%), churn, chargebacks</td>
-</tr>
-<tr>
-<td>Ladder</td>
-<td>Entry-to-core upgrade rate within 90 days, credit redemption, name-your-price average and upgrade rate</td>
-</tr>
-<tr>
-<td>Engagement</td>
-<td>Open, click and click-to-open rates, live session attendance, chat activity</td>
-</tr>
-<tr>
-<td>Production</td>
-<td>Promos, clips and webinars shipped against the calendar (webinars: 1.5 a month now, target 2), asset turnaround time</td>
-</tr>
-<tr>
-<td>Economics</td>
-<td>Daily gross revenue by franchise, LTV against CAC, payback period</td>
-</tr>
-</tbody>
-</table></div>
+<div class="kgrid"><div><h5>Acquisition</h5><ul><li>New leads and cost per lead</li><li>Signup-to-confirmed rate</li><li>CPA and EPC by partner</li><li>Webinar registrations and show-up rate</li></ul></div><div><h5>Conversion</h5><ul><li>Order-form conversion by layout</li><li>Average order value</li><li>Upsell take rate</li><li>Trial-to-paid</li><li>Sales by franchise</li></ul></div><div><h5>Video</h5><ul><li>Play rate</li><li>Watch-through to the offer</li><li>Conversion by lead variant</li></ul></div><div><h5>Retention</h5><ul><li>Renewal rate by product <b>(now 50 to 70%)</b></li><li>Refund rate by offer <b>(now 10 to 12%)</b></li><li>Churn</li><li>Chargebacks</li></ul></div><div><h5>Ladder</h5><ul><li>Entry-to-core upgrade rate within 90 days</li><li>Credit redemption</li><li>Name-your-price average and upgrade rate</li></ul></div><div><h5>Engagement</h5><ul><li>Open, click and click-to-open rates</li><li>Live session attendance</li><li>Chat activity</li></ul></div><div><h5>Production</h5><ul><li>Promos, clips and webinars shipped against the calendar</li><li>Webinars <b>(1.5 a month now, target 2)</b></li><li>Asset turnaround time</li></ul></div><div><h5>Economics</h5><ul><li>Daily gross revenue by franchise</li><li>LTV against CAC</li><li>Payback period</li></ul></div></div>
 <div class="fill">FILL IN: the numbers Hannah checks every day, so the dashboard starts from what the team already tracks.</div>
 
 </section><section class="sec"><p class="kicker">Detail D</p><h2 id="first90">How I'd start: the first 90 days</h2>
+<div class="tl"><div></div><div></div><div></div></div><div class="tlx"><span>Day 1</span><span>Day 45</span><span>Day 90</span></div>
 <div class="cards3">
 <div><small>Days 1 to 30</small><h4>Learn the business and fix the leaks</h4><p>Validate the product lineup, current metrics, customer segments, marketing calendar and team workflow. Identify and prioritize urgent checkout, offer and lead-capture issues. Establish a baseline for every product.</p></div>
 <div><small>Days 31 to 60</small><h4>Launch the first tests</h4><p>Run the 0DTE order form test and a first cross-product promotion test, using an existing customer touchpoint. Apply the Voz findings to a new promotional test. Establish a repeatable campaign and production workflow with the analysts.</p></div>
@@ -1010,9 +1004,9 @@ details.more>summary:focus-visible{outline:2px solid var(--limeText);outline-off
 </section><section class="sec"><p class="kicker">Detail E</p><h2 id="appendix">Quick fixes and open questions</h2>
 <h3>Quick fixes</h3>
 <p>Small items, each a few minutes to fix.</p>
-<ul>
-<li><strong>Special Situations (urgent if confirmed live):</strong> internal review notes ("VERIFY," "SUBSTANTIATE," "CLEAR," "CONFIRM") appear in the page text I copied, and the checkout I saw showed $49 against a $17 first-month offer.</li>
-<li><strong>Ripzone price (urgent if confirmed live):</strong> the order form advertises $2,499 a year; the checkout I saw showed $3,999.</li>
+<ul class="qf">
+<li class="urg"><strong>Special Situations (if confirmed live):</strong> internal review notes ("VERIFY," "SUBSTANTIATE," "CLEAR," "CONFIRM") appear in the page text I copied, and the checkout I saw showed $49 against a $17 first-month offer.</li>
+<li class="urg"><strong>Ripzone price (if confirmed live):</strong> the order form advertises $2,499 a year; the checkout I saw showed $3,999.</li>
 <li><strong>Ceres Club services button:</strong> it goes to a checkout page with no sales copy.</li>
 <li><strong>Year-to-date labels:</strong> Delta Strike and Trade To Close show results labeled "2025 YTD." If these are this year's numbers, the label is a year off; if not, the record is a year old.</li>
 <li><strong>Trade To Close services page:</strong> "The Alpha" is pasted twice ("in 6 months.he Alpha").</li>
