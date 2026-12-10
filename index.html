@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option Pit: Full Audit (for follow-up)</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23303b2d'/%3E%3Cpath d='M12 46 L26 32 L36 40 L52 18' fill='none' stroke='%23c7d644' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="description" content="Full audit behind the Option Pit Product Marketing &amp; Growth Plan.">
+<meta property="og:title" content="Option Pit: Full Audit (for follow-up)">
+<meta property="og:description" content="Full audit behind the Option Pit Product Marketing &amp; Growth Plan.">
+<meta name="theme-color" content="#303b2d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* Matches optionpit.com/services: olive nav, dark slate hero with a lime badge and a translucent panel, white page, bordered cards, light grey inner boxes, black results panels, lime accents. Poppins. */
+:root{color-scheme:light;--olive:#303b2d;--slate1:#132027;--slate2:#34505f;--lime:#c7d644;--limeText:#6f7d12;--ink:#1d261b;--mute:#4b5563;--line:#e5e7eb;--soft:#f9fafb;--amber:#e0a100}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;background:#fff}
+body{margin:0;color:var(--ink);background:#fff;font:16.5px/1.65 'Poppins',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;text-wrap:balance}
+a{color:var(--limeText);font-weight:600}
+.in,.nav .scroll,main{width:min(1040px,100% - 2*max(5vw,16px));margin-inline:auto}
+.draft{background:#000;color:#fff;text-align:center;font-size:13.5px;font-weight:600;padding:8px 16px}
+.draft b{color:var(--lime)}
+.nav{position:sticky;top:0;z-index:5;background:var(--olive);border-bottom:2px solid var(--lime)}
+.nav .scroll{display:flex;gap:4px;padding:8px 0;overflow-x:auto}
+.nav a{flex:none;text-decoration:none;color:#fff;font-size:14px;font-weight:700;padding:9px 14px;border-radius:99px}
+.nav a:hover{background:var(--lime);color:#111}
+.nav a:first-child{margin-left:auto}.nav a:last-child{margin-right:auto}
+@media(max-width:900px){.nav{position:static}}
+.top{background:linear-gradient(180deg,var(--slate1),var(--slate2));color:#fff;padding:clamp(40px,6vw,76px) 0 clamp(36px,5vw,60px);text-align:center}
+.top h1{font-size:clamp(34px,4.4vw,54px);font-weight:800;margin:0 0 18px}
+.top h1 em{font-style:normal;color:var(--lime)}
+.top .big{font-size:clamp(18px,2vw,22px);line-height:1.5;font-weight:600;color:#fff;max-width:820px;margin:0 auto 18px}
+.top p{color:#d5dde2;max-width:760px;margin:0 auto;font-size:16px}
+.parts{list-style:none;padding:22px;margin:32px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:900px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:16px;text-align:left}
+.parts li{margin:0;max-width:none;border-radius:12px;padding:16px 18px;font-size:14px;line-height:1.5;color:#d5dde2;background:rgba(0,0,0,.16)}
+.parts li:hover{background:rgba(0,0,0,.3)}
+.parts a{text-decoration:none;color:inherit;display:block;font-weight:400}
+.parts small{display:inline-block;background:var(--lime);color:#111;font-size:11.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:3px 10px;border-radius:99px;margin-bottom:8px}
+.parts strong{display:block;color:#fff;font-size:17px;font-weight:700;margin-bottom:4px}
+@media(max-width:700px){.parts{grid-template-columns:1fr;padding:14px}}
+main{padding:40px 0 80px;display:grid;gap:28px}
+.sec{background:#fff;border:1px solid var(--ink);border-radius:16px;padding:clamp(22px,3.4vw,40px)}
+.sec>p.kicker{display:inline-block;margin:0 0 12px;background:var(--lime);color:#111;font-size:12.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:5px 14px;border-radius:99px}
+.sec h2{font-size:clamp(26px,3.2vw,36px);font-weight:800;margin:0 0 16px;color:var(--ink)}
+.sec h2::after{content:"";display:block;width:80px;height:4px;background:var(--lime);border-radius:2px;margin-top:12px}
+.sec h3{font-size:clamp(20px,2.2vw,25px);font-weight:800;color:var(--ink);margin:40px 0 12px;padding-top:28px;border-top:1px solid var(--line)}
+.sec .kicker+h2+p+h3,.sec h2+h3{border-top:0;padding-top:0}
+.sec h4{font-size:17px;font-weight:700;color:var(--ink);margin:28px 0 10px}
+.sec h4::before{content:"";display:inline-block;width:10px;height:10px;background:var(--lime);border-radius:50%;margin-right:10px;vertical-align:1px}
+p,li{max-width:none}
+ul,ol{padding-left:22px}li{margin-bottom:6px}li::marker{color:var(--limeText)}
+strong{color:var(--ink)}
+.spec{display:grid;grid-template-columns:150px 1fr;margin:12px 0;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:4px 20px}
+.spec dt,.spec dd{padding:12px 0;border-bottom:1px solid var(--line);margin:0}
+.spec dt:last-of-type,.spec dd:last-of-type{border-bottom:0}
+.spec dt{font-size:12.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--limeText);padding-top:15px}
+.spec dd ul{margin:0;padding-left:20px}.spec dd li{margin-bottom:6px}.spec dd li:last-child{margin-bottom:0}
+.spec .fill{display:block;margin:0;padding:8px 12px}
+@media(max-width:640px){.spec{grid-template-columns:1fr;padding:4px 14px}.spec dt{border-bottom:0;padding-bottom:0}}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px;margin:12px 0 6px}
+th,td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--lime);background:#000}
+tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even) td{background:var(--soft)}
+td:first-child{font-weight:700;color:var(--ink)}
+.callout{background:#000;color:#e5e7eb;border-radius:12px;padding:20px 24px;margin:20px 0;max-width:none;font-size:15.5px}
+.callout b{color:var(--lime)}
+.callout strong,.callout li b{color:#fff}
+.callout ul{margin:10px 0 0}.callout li::marker{color:var(--lime)}
+.fill{background:#fff7e0;color:#6b4a00;border:1.5px dashed var(--amber);border-radius:10px;padding:10px 14px;margin:14px 0;font-size:14.5px;font-weight:600}
+span.fill{display:inline;padding:2px 7px;margin:0;font-size:inherit;border-radius:6px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8em;text-align:start;background:none!important}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--limeText)}.stack td:empty{display:none}}
+
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0}
+.cards3>div{background:var(--soft);border:1px solid var(--line);border-top:4px solid var(--lime);border-radius:12px;padding:18px 18px 16px}
+.cards3 h4{margin:0 0 8px!important}.cards3 h4::before{display:none}
+.cards3 small{display:block;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--limeText);margin-bottom:4px}
+.cards3 p{margin:0;font-size:15px}
+@media(max-width:820px){.cards3{grid-template-columns:1fr}}
+.top .parts.three{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1040px}
+.parts .out{display:block;margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.15);color:#fff;font-size:13.5px}
+.parts .out b{color:var(--lime)}
+@media(max-width:900px){.top .parts.three{grid-template-columns:1fr}}
+.band{background:#000;color:#e5e7eb;border-radius:16px;padding:clamp(24px,3.4vw,40px);display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.band h2{color:#fff;margin:0 0 8px;font-size:clamp(22px,2.6vw,30px)}
+.band p{margin:0;max-width:640px}
+.btn{display:inline-block;background:var(--lime);color:#111!important;text-decoration:none;font-weight:800;padding:14px 26px;border-radius:10px;white-space:nowrap}
+.btn:hover{filter:brightness(1.05)}
+.backlink{display:inline-block;margin-top:18px;color:var(--lime)!important}
+
+details.more{border:1px solid var(--line);border-radius:12px;margin:12px 0;background:#fff}
+details.more>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:18px 20px;font-size:18px;font-weight:800;color:var(--ink)}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary span{background:var(--lime);color:#111;font-size:11.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:99px;flex:none}
+details.more>summary::after{content:"+";margin-left:auto;font-size:24px;font-weight:600;color:var(--limeText);flex:none}
+details.more[open]>summary::after{content:"\2013"}
+details.more[open]>summary{border-bottom:1px solid var(--line)}
+details.more>summary:hover{background:var(--soft)}
+details.more>summary:focus-visible{outline:2px solid var(--limeText);outline-offset:2px}
+.more-body{padding:4px 20px 20px}
+.more-body h3:first-child{border-top:0;padding-top:0;margin-top:20px}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body>
+<div class="draft"><b>Draft:</b> yellow boxes are spots for you to fill in before sending.</div>
+<nav class="nav"><div class="scroll"><a href="#summary">Overview</a><a href="#priorities">Initiatives</a><a href="#audit">Audit</a><a href="#kpis">KPIs</a><a href="#first90">First 90 days</a><a href="#appendix">Quick fixes</a></div></nav>
+<header class="top" id="summary"><div class="in">
+<h1>Option Pit: <em>Full Audit</em></h1>
+<p class="big">The detail behind the Product Marketing &amp; Growth Plan: every initiative, all twelve order forms, the full Voz case study, the KPI dashboard, the first 90 days and the quick fixes.</p>
+<p>For the follow-up conversation, not for sending. Recheck every date and figure against the live pages before sharing any of it.</p>
+<ol class="parts"><li><a href="#priorities"><small>Detail A</small><strong>Detailed initiatives</strong>The seven initiatives behind the three priorities, grouped by priority.</a></li><li><a href="#audit"><small>Detail B</small><strong>The audit and the Voz case study</strong>Six fixes, all twelve order forms one by one, and the full Voz breakdown.</a></li><li><a href="#kpis"><small>Detail C</small><strong>The KPI dashboard</strong>The full set of daily and weekly metrics, by area.</a></li><li><a href="#first90"><small>Detail D</small><strong>The first 90 days</strong>How I'd start: learn and fix, launch the first tests, then scale what works.</a></li><li><a href="#appendix"><small>Detail E</small><strong>Quick fixes and open questions</strong>Small corrections, open questions and the pre-send checklist.</a></li></ol>
+<a class="backlink" href="https://gregbafitis.github.io/Option-Pit-PMM/" target="_blank" rel="noopener">Back to the plan</a>
+</div></header>
+<main><section class="sec"><p class="kicker">Detail A</p><h2 id="priorities">Detailed initiatives</h2>
+<p>These are the initiatives behind the three priorities above, grouped as components of each priority rather than seven separate projects.</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th>Priority</th>
+<th>Initiatives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Positioning and the customer journey</td>
+<td>0DTE as a potential flagship (1), the Ticker Highlight Show as the front end (2), Capitol Gains (3)</td>
+</tr>
+<tr>
+<td>2. Conversion and retention</td>
+<td>The order form template, onboarding and product messaging, covered under Six fixes in Detail B</td>
+</tr>
+<tr>
+<td>3. Media and acquisition</td>
+<td>Lead gen channels (4), a segment producer (5), analyst media training (6), the traditional VSL test (7)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Six of the seven came from our conversations, starting with 0DTE as a potential flagship; one, the Ticker Highlight Show as the front end, came from the audit and is a hypothesis to test against the numbers. For each: what it's for, what I'd build, how I'd measure it, and what I'd need to confirm first.</p>
+<h3>1. Build out 0DTE, a potential flagship</h3>
+<dl class="spec">
+<dt>Objective</dt><dd>Build out 0DTE as a potential flagship, as discussed on our calls: the service the front end, the free newsletters and the marketing calendar point to first, with a full path from a free daily note to annual renewals.</dd>
+<dt>Today</dt><dd>Led by Mark, using his Cash Zone approach on SPX and XSP: up to five trades a week, daily live charting with Licia, and a Thursday deep dive. $299 a month or $2,999 a year. Twelve triple-digit winners this year, the biggest 465%, per the services page (reporting period to confirm). Over the last 30 days, 8 of 10 trades won, and both losers are shown at -100%.</dd>
+<dt>What I'd build</dt><dd><ul>
+<li><b>Lead with verified, properly qualified proof.</b> The order form opens with "The $200 a Day Trading Blueprint" and "20% average daily profits." The services page publishes a record that counts the losses. Thirty days is a small sample and says nothing about what a new member will earn, so the point is the format: verified results with the period, sample size and losses shown, approved by compliance before use. That's CRT in practice.</li>
+<li><b>Make the Cash Zone the hook.</b> The bullseye explanation is the clearest teaching on the page. As a 60 to 90 second video from Mark, it becomes a lead gen asset for social and ads.</li>
+<li><b>Connect 0DTE Daily to 0DTE.</b> Licia's daily signal is a strong free product, but the paid service is never mentioned: the only call to action is a general "Subscribe Now" that goes to the services page. End each post with what today's signal means for the Cash Zone, plus a link to join 0DTE. Fix the yellow-on-yellow signup button and add a welcome sequence.</li>
+<li><b>A signal scorecard.</b> Licia's daily signal runs green (a high probability the market moves higher), yellow or red. The ten posts from November 12 to December 1 were all yellow lights. A running record of how green, yellow and red days played out would give the signal more weight, in the same spirit as the Live Portfolio.</li>
+<li><b>A ladder:</b> 0DTE Daily, then a low-priced first purchase such as the Cash Zone tutorials, then monthly, then annual, then Trader X. XSP is one-tenth the size of SPX, which makes it a natural entry point for smaller accounts.</li>
+<li><b>Sell the annual plan.</b> Twelve months at $299 is $3,588, so annual saves $589, and it adds direct access to Mark and Licia and the VIP line. The form shows neither the savings nor the difference clearly.</li>
+</ul></dd>
+<dt>Measure</dt><dd>0DTE Daily signups, free-to-paid conversion, monthly-to-annual upgrades, renewals.</dd>
+<dt>Need from you</dt><dd><span class="fill">FILL IN: member count, and what a full build-out looks like (more members, new tiers, an XSP entry offer, or something else).</span></dd>
+</dl>
+
+<h3>2. Build the front end with the Ticker Highlight Show</h3>
+<dl class="spec">
+<dt>Objective</dt><dd>Make the $49 Ticker Highlight Show the front door to Option Pit: the first purchase for new buyers, feeding 0DTE first, and the place buyers find the trader whose style fits them.</dd>
+<dt>Why it fits</dt><dd>Most front ends sell one analyst. This one puts all five traders in front of a buyer for $49, with a public record of every trade: 81 since February 2025, all 26 losers included. Every other service is one step up from it.</dd>
+<dt>What I'd build</dt><dd><ul>
+<li><b>Tag every pick by trader,</b> in each alert and in each row of the track record.</li>
+<li><b>0DTE as the first upgrade.</b> Mark is on the panel every Monday. A $49 member who follows his calls is one step from 0DTE at $299 a month, so the first upgrade offer goes there.</li>
+<li><b>Make the closeout alert the upsell.</b> "This was Licia's call. She trades this style two to three times a week in Option Shopper." A member who just made money on a trader's call is that trader's best prospect.</li>
+<li><b>A 90-day upgrade path based on behavior.</b> Track which traders' picks each member opens and acts on, and offer the matching service at day 30, 60 and 90, with the $49 payments so far credited toward a first annual plan.</li>
+<li><b>The free show as the lead gen engine.</b> Five traders arguing is ready-made short-form content: each disagreement becomes a clip that ends with "get Monday's pick for $49." This ties together the producer, short-form VSL and media training priorities below.</li>
+<li><b>Onboarding for losing weeks.</b> About one trade in three loses. A welcome week that walks through the record, losers included, keeps members through a bad stretch.</li>
+<li><b>Set its role beside Special Situations,</b> the other $49 multi-trader product: the Ticker Highlight Show as the always-on front end, Special Situations as the event-driven promo. See the order form audit.</li>
+<li><b>A price test,</b> $49 against a higher price point, judged on revenue per member over 12 months rather than front-end sales.</li>
+<li><b>Fixes from the audit:</b> update the record every week, correct the RDDT example, and drop the billing address from the checkout.</li>
+</ul></dd>
+<dt>Measure</dt><dd>Free-show to paid conversion, month-two retention, upgrade rate within 90 days by trader, and 12-month revenue per $49 member, which sets how much Option Pit can pay to acquire one.</dd>
+<dt>Background</dt><dd>At NXT Wave I ran this model: a $49 against $79 price test that $79 won, and a $219 back end that 19.7% of front-end buyers took.</dd>
+<dt>Need from you</dt><dd><span class="fill">FILL IN: paying members today, monthly churn, how many upgrade and to which services, and whether anyone tracks which traders' picks drive the most engagement.</span></dd>
+</dl>
+
+<h3>3. Market Frank's service, Capitol Gains, properly</h3>
+<dl class="spec">
+<dt>Objective</dt><dd>Sell Capitol Gains on its real edge, reading public government documents that Wall Street doesn't, with a page and a launch calendar that match the quality of the research.</dd>
+<dt>Today</dt><dd>Frank reads government contracts, Pentagon procurement documents and defense appropriations; Andrew builds the options trade. Alerts by email and phone, a weekly live session on Tuesdays at 2, and a weekly positions summary. $1,799 a year or $499 a quarter. Frank also writes the free Power Moves newsletter.</dd>
+<dt>What I'd build</dt><dd><ul>
+<li><b>Position it on public documents.</b> "Frank reads the 247-page contract filings Wall Street never opens" is a strong hook, and it's true. "Washington's Secrets," "insider-feel" and connections to "Secret Service members" suggest inside information, which is a compliance risk for a trading service. The honest version is also the more interesting one.</li>
+<li><b>Rebuild the order form.</b> Today it has no price in the copy, no list of what's included, no record and no guarantee. Use the full template: a short video from Frank on how he reads a filing, the record, a priced value stack and the two plans side by side.</li>
+<li><b>Lead with the record and keep RCAT as the story.</b> The $0.05 calls that went to $2.75, +5,400%, are a great example and a rare one. The record says what members can expect: two of the last three trades won, with $6,783 on $1,000 a trade in the record labeled "2025 YTD" (period and calculation to confirm).</li>
+<li><b>A campaign calendar from Washington's.</b> Budget deadlines, defense appropriations and major contract awards come on a schedule, the way earnings do for Delta Strike. Each one is a reason to run a promo.</li>
+<li><b>Power Moves as the front door,</b> with each issue pointing to Capitol Gains.</li>
+</ul></dd>
+<dt>Measure</dt><dd>Order-form conversion, sales per campaign, Power Moves to Capitol Gains upgrades, refund rate.</dd>
+<dt>Need from you</dt><dd><span class="fill">FILL IN: member count, and how Capitol Gains is marketed today.</span></dd>
+</dl>
+
+<h3>4. Lead gen channels</h3>
+<dl class="spec">
+<dt>Objective</dt><dd>More leads from more than one channel, each with its own cost and conversion numbers.</dd>
+</dl>
+
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th>Channel</th>
+<th>What I'd build</th>
+<th>Measure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Webinars</td>
+<td>One template and a calendar to get from 1.5 to 2 a month, each with a registration page, reminders and a replay sequence</td>
+<td>Registrations, show-up rate, sales per attendee</td>
+</tr>
+<tr>
+<td>Short-form VSLs</td>
+<td>60 to 90 second videos, each built on one lead, cut from long promos and live sessions</td>
+<td>Cost per lead, click-through, conversion by lead</td>
+</tr>
+<tr>
+<td>Tripwires</td>
+<td>A low-priced first purchase offered right after signup, like the $49-a-month Ticker Highlight Show trade</td>
+<td>Take rate, upgrade rate within 90 days</td>
+</tr>
+<tr>
+<td>YouTube ads</td>
+<td>Ads built from the best clips, plus retargeting for site visitors who didn't sign up</td>
+<td>Cost per lead, view rate, leads by video</td>
+</tr>
+</tbody>
+</table></div>
+<dl class="spec">
+<dt>Need from you</dt><dd><span class="fill">FILL IN: current ad spend by channel and the cost-per-lead target.</span></dd>
+</dl>
+
+<h3>5. A segment producer for the free shows</h3>
+<dl class="spec">
+<dt>Objective</dt><dd>Give the analysts more time to prepare, and make every free show feed lead gen.</dd>
+<dt>What I'd build</dt><dd><ul>
+<li><b>Before the show:</b> a run of show for each episode, segment topics, charts and graphics ready ahead of time, and guests booked.</li>
+<li><b>During:</b> keep the show on time and flag moments worth clipping.</li>
+<li><b>After:</b> clips, a short write-up and an email to the free list.</li>
+</ul></dd>
+<dt>Measure</dt><dd>Prep time per analyst, episodes on schedule, clips per show, leads per show.</dd>
+<dt>Background</dt><dd>This is the work I did as a producer at Stansberry Research.</dd>
+<dt>Need from you</dt><dd><span class="fill">FILL IN: which free shows, how often they run, and who preps them now.</span></dd>
+</dl>
+
+<h3>6. Media training for analysts, and products that fit each thesis</h3>
+<dl class="spec">
+<dt>Objective</dt><dd>Analysts who sell well on camera, and products built on each analyst's trading thesis.</dd>
+<dt>What I'd build</dt><dd><ul>
+<li><b>On-camera coaching:</b> a strong open, one clear idea per segment, and turning their own trades into stories.</li>
+<li><b>A thesis-to-product map:</b> for each analyst, their trading thesis, the products that express it, and the gaps. New products start from the thesis, so the analyst can sell them in their own words.</li>
+</ul></dd>
+<dt>Measure</dt><dd>Watch-through by analyst, and conversion on analyst-led promos.</dd>
+<dt>Need from you</dt><dd><span class="fill">FILL IN: which analysts to start with.</span></dd>
+</dl>
+
+<h3>7. Test a traditional VSL</h3>
+<dl class="spec">
+<dt>Objective</dt><dd>Find out whether a cheaper, faster format converts as well as a produced promo.</dd>
+<dt>What I'd build</dt><dd>A classic direct-response VSL: text on screen with a voiceover, a long-form story and the offer at the end. The lead is easy to swap, so it doubles as a lead-testing tool. Run it head to head against the produced Voz promo, on the same offer and traffic.</dd>
+<dt>Measure</dt><dd>Conversion and revenue per visitor by format, and production cost per promo.</dd>
+<dt>Need from you</dt><dd><span class="fill">FILL IN: whether to test this first, and on which offer.</span></dd>
+</dl>
+
+</section><section class="sec"><p class="kicker">Detail B</p><h2 id="audit">The audit and the Voz case study</h2>
+<p>I walked OptionPit.com as a new prospect would, then went through the order form for every product on the services page and compared each one with how the services page describes it: twelve order forms in all. Four things shaped what I found.</p>
+<ul>
+<li><strong>The best proof is on the wrong page.</strong> The services page and the Ticker Highlight Show publish real records, losers included. Most order forms leave that proof out and run older, hotter copy instead.</li>
+<li><strong>The pages disagree with each other.</strong> Two checkouts I saw showed more than the advertised price, and win rates, deliverables and team details change from page to page. Each mismatch is a likely refund or dispute.</li>
+<li><strong>Lead capture breaks first.</strong> I signed up for the free newsletter three times and never got a confirmation email, and most newsletter pages have no signup at all.</li>
+<li><strong>The Voz promo changed my read.</strong> I first saw it as the best marketing on the site. Learning on our calls that it hasn't performed shifted my focus. Without the funnel data I can't say why; my working hypothesis is that the structure around the video matters more than the production, which the data would confirm or rule out.</li>
+</ul>
+<h3>What's working</h3>
+<ul>
+<li><strong>CRT and open results.</strong> The Ticker Highlight Show page publishes all 81 trades since February 2025, all 26 losers included, and says "most trades don't do that" about its best win. That honesty is the brand's edge, and it sells.</li>
+<li><strong>Live access to the traders.</strong> Hours of live video every day, a live trading room and community chat. Few competitors can match it, and it's the raw material for more content.</li>
+<li><strong>The services page.</strong> The most thorough page on the site.</li>
+<li><strong>Two order forms worth copying.</strong> Weekly Profit Cycles is clean, with a choice to call or check out. Game Plan opens with a short video from Olivia and a clear list of what members get.</li>
+<li><strong>Trust offers.</strong> The 7-day free trial and a human phone line on the order forms lower the risk of a first purchase.</li>
+</ul>
+<div class="fill">FILL IN: anything Hannah, Mark or Bret flagged as working well that I missed.</div>
+
+<h3>Six fixes, in order of payoff</h3>
+<h4>1. Fix what breaks trust, once confirmed (this week)</h4>
+<p>These come from the pages and checkouts as I captured them. Each needs confirming on the live, customer-facing page first.</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th>Problem</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Internal review notes ("VERIFY," "SUBSTANTIATE," "CONFIRM") appear in the Special Situations page text I copied</td>
+<td>If they show on the live page, remove them and complete the checks they ask for</td>
+</tr>
+<tr>
+<td>Ripzone advertises $2,499 a year; the checkout I saw showed $3,999. Special Situations offers a $17 first month; the checkout I saw showed $49</td>
+<td>If confirmed on the live checkouts, make each one match its offer</td>
+</tr>
+<tr>
+<td>Expired dates: a September 2026 "mission" on the Ceres Club, a June SpaceX trade, an April masterclass on Turbo Income, the Game Plan countdown at 00:00</td>
+<td>If still live, remove them or replace them with rolling dates</td>
+</tr>
+<tr>
+<td>The Ceres Club services button leads to a checkout with no sales copy</td>
+<td>Point it to an always-on sales page</td>
+</tr>
+<tr>
+<td>Track records end in October or November, and two are labeled "2025 YTD"</td>
+<td>Update weekly and label the year correctly</td>
+</tr>
+</tbody>
+</table></div>
+<p>Measure: refund and dispute rate by product.</p>
+<h4>2. Plug the lead leaks (first two weeks)</h4>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th>Problem</th>
+<th>Fix</th>
+<th>Measure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Three newsletter signups, no confirmation email</td>
+<td>Fix delivery; add a short welcome sequence that introduces the traders</td>
+<td>Signup-to-confirmed rate, welcome open rate</td>
+</tr>
+<tr>
+<td>Most newsletter pages have no signup. State of the Market goes to a broken link. 0DTE Daily's button is yellow on yellow</td>
+<td>One template with a visible signup on every newsletter page</td>
+<td>New leads per day, by page</td>
+</tr>
+<tr>
+<td>Events on the calendar don't lead to a registration page</td>
+<td>Link every event to a page that captures the email</td>
+<td>Registrations per event, show-up rate</td>
+</tr>
+<tr>
+<td>Live Trading is the biggest button in the header, with no sign a session is on</td>
+<td>A red "LIVE" tag while a session is running</td>
+<td>Clicks into live sessions</td>
+</tr>
+</tbody>
+</table></div>
+<div class="fill">FILL IN: confirm the confirmation emails weren't in spam or promotions.</div>
+
+<h4>3. One order form template, built from what already works (weeks 2 to 6)</h4>
+<p>Every order form is built differently today. The best version already exists in pieces across the site:</p>
+<ul>
+<li><strong>The record from the Ticker Highlight Show:</strong> every trade, losers included, with the period and sample size shown and the hypothetical clearly labeled, verified and approved by compliance before use. The Ceres Club's stat tiles are the best way to summarize it.</li>
+<li><strong>The value stack from Ripzone:</strong> every deliverable listed with a price, adding up to the anchor.</li>
+<li><strong>The video from Game Plan:</strong> a short video from the trader at the top.</li>
+<li><strong>The onboarding from Weekly Profit Cycles:</strong> a new-member session and a getting-started class.</li>
+<li><strong>The plans from Weekly Profit Cycles and 0DTE:</strong> a lower-commitment plan beside annual, with the annual savings shown.</li>
+<li><strong>The terms from Turbo Income and the 14-day forms:</strong> one guarantee, stated the same way everywhere and written into the checkout terms.</li>
+</ul>
+<p>Build the template once, apply it to every product, and A/B test the layout: checkout beside the copy, as on Delta Strike, against checkout at the end of the letter, as on Trade To Close. Measure: order-form conversion by product and by layout.</p>
+<h4>4. Make every promo match CRT</h4>
+<p>Some promos pull against the honest style that sells on the Ticker Highlight Show page: "The $200 a Day Trading Blueprint" on 0DTE, a guaranteed 50% profit on the Fed trade, "$500 to $1,500 per trade in minutes," "multiply your wealth 32X in a year" on Game Plan, "2.5X your wealth" on the Ceres Club, and "Washington's Secrets" on Capitol Gains, which also suggests inside information. Bringing those in line with CRT protects the brand and lowers compliance risk. Measure: refund rate by offer, now 10 to 12% overall.</p>
+<h4>5. A clear ladder from free to premium</h4>
+<p>The products exist; I don't yet see a defined path between them. The audit suggests what the ladder could be:</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th>Tier</th>
+<th>Products</th>
+<th>Its job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Free</td>
+<td>The trader newsletters (0DTE Daily, Power Moves, Option Pit Income and others) and the free Ticker Highlight Show</td>
+<td>Capture the email and match the reader to a trader</td>
+</tr>
+<tr>
+<td>Front end</td>
+<td>The Ticker Highlight Show at $49 a month; Special Situations as the event-driven promo</td>
+<td>First purchase across the whole desk</td>
+</tr>
+<tr>
+<td>Potential flagship</td>
+<td>0DTE, at $299 a month or $2,999 a year</td>
+<td>The first upgrade, and the service the marketing points to first</td>
+</tr>
+<tr>
+<td>Core</td>
+<td>Delta Strike, Ripzone, Option Shopper, Trade To Close and Game Plan, Turbo Income, Weekly Profit Cycles, Capitol Gains</td>
+<td>One trader's style, sold on that trader's record</td>
+</tr>
+<tr>
+<td>Premium</td>
+<td>The Ceres Club and Trader X</td>
+<td>Highest-value members</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each free newsletter can point to its writer's service, while Ticker Highlight Show trades can introduce the trader behind each recommendation. A 30 to 90 day upgrade sequence would give us a way to test whether that creates a measurable path to higher-value memberships. Measure: front-end-to-flagship and front-end-to-core upgrade rates within 90 days.</p>
+<h4>6. A production engine for the creative bottleneck</h4>
+<p>Clip the live sessions (three to five moments a week per trader), run webinars from one template and calendar, and reuse winning webinars as evergreen VSLs and order-page videos.</p>
+<div class="fill">FILL IN: how a webinar goes from idea to live today, and where it gets stuck.</div>
+
+<h3>Order form audit</h3>
+<p>I went through the order form for each product and compared it with how the same product is described on the services page.</p>
+<p>A note on the performance figures in this audit: I'm reviewing how results are presented, including whether a published summary matches its own trade table and whether assumptions are disclosed. Whether the underlying trades and methodology hold up is for the company and compliance to substantiate before any figure is used in marketing.</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th>Product</th>
+<th>Trader</th>
+<th>Price</th>
+<th>Order form leads with</th>
+<th>Proof published elsewhere</th>
+<th>Gap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ticker Highlight Show</td>
+<td>The team: Mark, Hans, Tim, Andrew and Licia</td>
+<td>$49 a month</td>
+<td>Every trade since February 2025: 81 closed, 66.7% won, all 26 losers shown</td>
+<td>On the page itself</td>
+<td>The benchmark; the record stops at October 13</td>
+</tr>
+<tr>
+<td>0DTE</td>
+<td>Mark Sebastian</td>
+<td>$299 a month or $2,999 a year</td>
+<td>"The $200 a Day Trading Blueprint"</td>
+<td>8 of 10 winners in the last 30 days, both losers shown</td>
+<td>Hype headline; the honest record isn't used</td>
+</tr>
+<tr>
+<td>Delta Strike</td>
+<td>Mark Sebastian</td>
+<td>$2,999 a year</td>
+<td>"7 Trades, 7 Wins" and an old trade in LAC</td>
+<td>168 trades labeled "2025 YTD," +18% a trade, +$30,869 with $1,000 in every trade including losers</td>
+<td>Copy written in 2024; half the deliverables missing</td>
+</tr>
+<tr>
+<td>Ripzone</td>
+<td>Andrew Giovinazzi</td>
+<td>Shown as $2,499 (from $5,999); checkout charges $3,999 a year</td>
+<td>"Attack the #1 Most Profitable and Predictable Trade in the Market"</td>
+<td>None published, on either page</td>
+<td>Advertised price and checkout price don't match; no results anywhere</td>
+</tr>
+<tr>
+<td>Option Shopper</td>
+<td>Licia Leslie</td>
+<td>$1,999 a year</td>
+<td>"Pitchforks Predict Price" and an April 2025 GLD trade</td>
+<td>A 602% winner on TSM and 9 triple-digit winners this year, on the services page</td>
+<td>Order form shows smaller wins than the services page; no full record; no guarantee stated</td>
+</tr>
+<tr>
+<td>Trade To Close</td>
+<td>Olivia Voz</td>
+<td>$1,997 a year</td>
+<td>The services-page summary, repeated</td>
+<td>11 of 12 winners in the last 30 days; +$21,204 at +18.6% a trade, labeled "2025 YTD"</td>
+<td>The only form that uses its record, but there's no sales copy around it</td>
+</tr>
+<tr>
+<td>Turbo Income</td>
+<td>Hans Albrecht</td>
+<td>$1,799 a year (from $3,000)</td>
+<td>"$1 billion dollars worth of experience," 93% and 94% win rates</td>
+<td>91% win rate and +$26,133, labeled "2025 YTD"; 8 of 8 winners in the latest list</td>
+<td>Three different win rates; a masterclass "starting on April 1"; its unusual guarantee is missing from the checkout terms</td>
+</tr>
+<tr>
+<td>Weekly Profit Cycles</td>
+<td>Andrew Giovinazzi</td>
+<td>$1,799 a year or $499 a quarter</td>
+<td>A 191% winner on a 900-point drop and 555% on a 5% rally</td>
+<td>None published</td>
+<td>The core statistic differs between pages and doesn't match its own math; 2025 copy</td>
+</tr>
+<tr>
+<td>The Ceres Club</td>
+<td>Andrew Giovinazzi</td>
+<td>$4,997 a year on the services page; $2,495 on the current promo</td>
+<td>Services button: a bare checkout, no copy. Current promo: "Our mission is to 2.5X your wealth by September 19, 2026"</td>
+<td>A 2026 record on the promo page: 14 trades, 13 winners, the loser shown</td>
+<td>The best results table on the site sits only on a promo; buyers from the services page get none of it</td>
+</tr>
+<tr>
+<td>Capitol Gains</td>
+<td>Frank Gregory and Andrew Giovinazzi</td>
+<td>$1,799 a year or $499 a quarter; the services page shows "Regular Price: $2,999" crossed out</td>
+<td>A 5,400% RCAT trade "back in November"</td>
+<td>2 of 3 winners in the last 30 days; $6,783 on $1,000 a trade, labeled "2025 YTD"</td>
+<td>No price, deliverables, record or guarantee in the copy; "Capital Gains" at checkout</td>
+</tr>
+<tr>
+<td>Special Situations</td>
+<td>The desk; the promo leads with Garrett Baldwin</td>
+<td>First month $17, then $49 a month; checkout charges $49</td>
+<td>Garrett's SpaceX IPO trade, "Tuesday, June 16"</td>
+<td>24 winning trades since September (winners only); $8,778 on $1,000 a trade, labeled "2025 YTD"</td>
+<td>Internal review notes visible on the page; a June deadline; $17 offer, $49 checkout</td>
+</tr>
+<tr>
+<td>Game Plan</td>
+<td>Olivia Voz</td>
+<td>$249, $599 or $1,999</td>
+<td>A video from Olivia</td>
+<td>88% hit rate, 67% average payout in the Voz promo</td>
+<td>Income claims; long scroll to price</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><b>What the audit found:</b><ul>
+<li><b>The best proof is on the wrong page.</b> The services page has recent results, losers counted and year-to-date totals. The order forms run older, hotter copy and leave that proof out. Moving it over, once verified and approved by compliance, looks like one of the quickest wins: no new production, and every page comes in line with CRT. The Ceres Club order form already shows the format to copy: stat tiles and a full trade table, losers included.</li>
+<li><b>The services page and order forms disagree.</b> Trades per week, deliverables and prices differ between the two, and on Ripzone the checkout charges more than the advertised price. Mismatches like these drive refunds and disputes.</li>
+<li><b>Dated copy.</b> Delta Strike, Ripzone and Option Shopper all argue from 2024 or early 2025 trades and events.</li>
+<li><b>Trade To Close shows the fix works, and its limit.</b> It's the only order form that leads with its real record, and the page is little else: no story, no example, no video and no value stack. The best order form would combine pieces that already exist: Trade To Close's record, Ripzone's value stack, Game Plan's video and the Ticker Highlight Show page's track record and trade walkthroughs.</li>
+<li><b>The Ticker Highlight Show could become the front door to the broader service lineup.</b> Five traders, one $49 trade a week, and a full public record. Each trade comes from one trader's style, so each one could introduce that trader's service: a Licia call to Option Shopper, an Andrew call to Weekly Profit Cycles. Whether that creates a real path upward is something to test.</li>
+<li><b>Some services-page buttons skip the sale.</b> The Ceres Club button goes straight to a checkout with no copy, while its best material sits on a promo. Every product needs an evergreen sales page that its services-page button points to.</li>
+<li><b>Onboarding exists on one product.</b> Weekly Profit Cycles has a Monday session for new members, a getting-started class and an account setup guide. No other order form mentions onboarding, and the first weeks are when a new member decides whether to renew.</li>
+<li><b>Terms change from form to form.</b> Three forms state a 14-day money-back guarantee; Option Shopper states none. Only 0DTE offers monthly. One standard set of terms would make the products easier to compare and to trust.</li>
+</ul></div>
+
+<h4>Listed, but no way to buy: Project Next and Alpha AI</h4>
+<p>Two services on the services page have no button to an order form: Licia's Project Next, an overnight options service built on her Tilt Score, and Mark's Alpha AI, a short-squeeze scanner. If they're being retired, the services page is still selling them: a reader who wants either one hits a dead end, and that interest is lost.</p>
+<ul>
+<li><strong>If they're closing:</strong> take them off the services page, or mark them "closed to new members" with a waitlist signup, so the interest becomes a lead. Point their readers to the closest live service: Option Shopper for Licia's followers, 0DTE or Delta Strike for Mark's.</li>
+<li><strong>If they're staying:</strong> each needs an order form. Both already have results to lead with: Alpha AI shows 27 trades since March at an 81% win rate, and Project Next has a track record page.</li>
+</ul>
+<div class="fill">FILL IN: confirm whether Project Next and Alpha AI are being retired.</div>
+
+<h4>Ticker Highlight Show (the trading team)</h4>
+<dl class="spec">
+<dt>The offer</dt><dd>A free live show every Monday at 10:30 ET, where five traders argue their best ideas down to one option trade. Members pay $49 a month for the trade alert, closeout alerts, weekly updates, a training library and the community, with a 14-day money-back guarantee.</dd>
+<dt>What works</dt><dd><ul>
+<li><b>The most honest order form on the site,</b> and the one to copy. Every trade since February 2025 is in a table, all 26 losers included: 81 trades, 54 winners, one breakeven, a 66.7% win rate. The published summary reconciles with the displayed trade table.</li>
+<li><b>A properly disclosed hypothetical:</b> $10,000 to $32,296, with the rules, the assumptions and "not the results of an actual account" written out.</li>
+<li><b>Trade walkthroughs that teach:</b> the setup, the entry and the exit, with each trader's view of the RDDT call, and "most trades don't do that" about the best one.</li>
+<li><b>A real countdown.</b> It counts down to the next Monday trade, an actual event, unlike the expired timers on other forms.</li>
+<li><b>A story that sells the whole company:</b> five former floor traders, 16 years in business, one trade a week.</li>
+<li><b>The right price for a first purchase:</b> $49 a month, cancel anytime.</li>
+</ul></dd>
+<dt>Issues</dt><dd><ul>
+<li><b>The record stops at October 13, 2026,</b> though the page promises a trade every Monday. Seven weeks without an update undercuts the main selling point.</li>
+<li><b>An example that doesn't match the table.</b> The RDDT walkthrough has an entry at $5.20 and an exit at $9.95, which is +91%. The table shows +100%.</li>
+<li><b>The close slips into hype:</b> "Collect the gains," "It's that easy," and 1,115 members "who are already making money," right after a table that shows a third of trades losing.</li>
+<li><b>"One GOOGL play covers your subscription for a year"</b> depends on how much a member puts in, which the page doesn't say.</li>
+<li><b>The services page doesn't match:</b> it says the show is "a single hour," then lists 10:30 to 10:45. The "What You Get" line is cut off mid-word ("plus alerts fro").</li>
+<li><b>A billing address for a $49 checkout.</b> Option Shopper's checkout asks only for name, email and payment.</li>
+</ul></dd>
+<dt>Fixes</dt><dd><ul>
+<li><b>Update the record every week,</b> automatically if possible. It's the page's main asset.</li>
+<li><b>Fix the RDDT numbers</b> so the walkthrough and the table agree.</li>
+<li><b>End the way the page begins:</b> honest, with the record as the close.</li>
+<li><b>Point each trade to its trader's service.</b> The closeout alert for a Licia trade can introduce Option Shopper; an Andrew trade, Weekly Profit Cycles. This turns the $49 product into the front door for every service.</li>
+<li><b>Drop the billing address</b> from the $49 checkout.</li>
+</ul></dd>
+<dt>Measure</dt><dd>Free-show attendance to paid conversion, month-two retention, and upgrades to each trader's service.</dd>
+</dl>
+
+<h4>Delta Strike (Mark Sebastian)</h4>
+<dl class="spec">
+<dt>The offer</dt><dd>Mark follows institutional options flow, especially around earnings, and takes quick swing trades on cheap options: two to three positions a week at about $100 each, with a daily live session from 12 to 12:30. The services page bills it as the only service with daily live access to Mark. $2,999 a year, 14-day money-back guarantee.</dd>
+<dt>What works</dt><dd><ul>
+<li><b>A clear mechanism.</b> "Big Money overpays for options; we buy the cheaper one" is easy to grasp, and the three steps (spot the flow, authenticate, optimize) make it feel like a system.</li>
+<li><b>A worked example</b> with the option chain and the reasoning behind the pick.</li>
+<li><b>Clean compliance:</b> the auto-renewal, cancellation and guarantee terms are written out in plain language, and the phone number for orders sits at the top.</li>
+</ul></dd>
+<dt>Issues</dt><dd><ul>
+<li><b>Stale copy.</b> The lead is about a "massive resurgence in 2024," the MAG 7 and an old February trade in LAC. The services page has a full 2026 record that never appears.</li>
+<li><b>The headline undersells the real record.</b> "7 Trades, 7 Wins" invites doubt. The published record is stronger and more believable: 11 of 15 winners in the last 30 days, and +$30,869 on 168 trades in the record labeled "2025 YTD," with $1,000 in every trade, losers included.</li>
+<li><b>Claims that cut against CRT:</b> "double our money every week," and "Big Money is correct about 80% of the time" with no source.</li>
+<li><b>Half the deliverables are missing.</b> The services page lists the Option Pit Bootcamp, a five-hour Directional Trading Masterclass, the VIX Blueprint, the Live Portfolio and the daily watchlist. The order form shows four items, two of them with the same heading and the same bullet points.</li>
+<li><b>Its best selling points are buried:</b> daily live access to Mark, and trades that cost about $100.</li>
+<li><b>One price only.</b> $2,999 a year with no monthly or quarterly entry, while 0DTE, also Mark's, offers $299 a month.</li>
+<li><b>Typos:</b> "53%%," "43%%," "led to of 71%," "deal Tesla was making," "The focus have been," and a lowercase "i."</li>
+</ul></dd>
+<dt>Fixes</dt><dd><ul>
+<li><b>Rewrite the lead around the current, verified record:</b> the year-to-date results as the main proof, and a recent trade as the worked example.</li>
+<li><b>Lead with the two strongest hooks:</b> "trade alongside Mark live every day" and "trades that cost about $100."</li>
+<li><b>Rebuild the value stack</b> with every deliverable from the services page, priced against the $2,999.</li>
+<li><b>Test a monthly or quarterly option</b> as the entry point, with annual as the upgrade.</li>
+<li><b>Time the promos to earnings season,</b> four times a year, when the flow is busiest. That gives Delta Strike a built-in campaign calendar.</li>
+</ul></dd>
+<dt>Measure</dt><dd>Order-form conversion before and after the rewrite, sales per earnings season, refund rate.</dd>
+</dl>
+
+<h4>Ripzone (Andrew Giovinazzi)</h4>
+<dl class="spec">
+<dt>The offer</dt><dd>Andrew trades volatility: the VIX and its products, such as VXX, UVXY, UVIX and SVIX. Daily live session from 11 to 11:30, the only daily live access to Andrew. A 14-day money-back guarantee.</dd>
+<dt>What works</dt><dd><ul>
+<li><b>The best value stack on the site.</b> Every deliverable is listed with a crossed-out price, which none of the other order forms do.</li>
+<li><b>A concrete comparison:</b> in a year you could have traded five rips on Apple, two on Palantir, three on Amazon, and twelve on the VIX.</li>
+<li><b>A named method:</b> three indicators, the VIX Zone, VIX Direction and VIX Curve, that give the service a system to teach.</li>
+</ul></dd>
+<dt>Issues</dt><dd><ul>
+<li><b>The price doesn't match at checkout.</b> The page offers one year for $2,499, down from $5,999. The checkout total and the renewal terms both say $3,999 a year. If that's what the live checkout shows, a buyer who reads the headline and gets charged $3,999 is a likely refund or dispute, and I'd fix it first.</li>
+<li><b>The discount doesn't add up.</b> $2,499 off $5,999 is 58%, shown as 60%, and the crossed-out values in the stack total $3,893, not $5,999.</li>
+<li><b>Trades per week don't match.</b> The services page promises two to three trades a week; the order form promises one.</li>
+<li><b>Deliverables don't match.</b> The services page lists a Volatility Decay Calculator and three masterclasses; the order form has no calculator, and lists 25 hours of courses plus a four-class VIX Zone series.</li>
+<li><b>No results, anywhere.</b> 0DTE and Delta Strike publish their record; Ripzone has only counts of opportunities. For a product called "the most predictable trade in the market," that's the biggest gap.</li>
+<li><b>Dated urgency.</b> The case for joining now compares the first four months of 2024 and 2025, and says tariffs and the President's posts "aren't going anywhere for the next 3 years."</li>
+<li><b>Absolute claims:</b> "#1 Most Profitable and Predictable Trade," "No equity has half the predictability," and on the services page, "99.9% of retail traders miss them." The VIX also isn't an equity, so the comparison doesn't hold.</li>
+<li><b>Confusing names:</b> "Cash Collision" trades here and "Cash Zone" trades in 0DTE sound like the same thing.</li>
+</ul></dd>
+<dt>Fixes</dt><dd><ul>
+<li><b>Confirm the live checkout, then fix the price,</b> so the headline, the stack and the checkout show the same number.</li>
+<li><b>Publish a Ripzone record</b> in the same format as 0DTE and Delta Strike: the last 30 days and year to date, losers included. Then lead the order form with it.</li>
+<li><b>Match the services page:</b> one number for trades per week and one list of deliverables, with the stack adding up to the anchor price.</li>
+<li><b>Refresh the urgency</b> with current volatility events, and keep the Apple, Palantir, Amazon and VIX comparison, updated to the last 12 months.</li>
+<li><b>Use the stack format on every order form.</b> It's the clearest way to show value, and only Ripzone has it.</li>
+</ul></dd>
+<dt>Measure</dt><dd>Order-form conversion, refunds and disputes before and after the price fix.</dd>
+</dl>
+
+<h4>Option Shopper (Licia Leslie)</h4>
+<dl class="spec">
+<dt>The offer</dt><dd>Licia uses pitchforks and candlestick charts to pick cheap options, about $200 a trade on average, with exact entry and exit points. Two to three trades a week and a weekly live session on Tuesdays from 1 to 2. $1,999 a year.</dd>
+<dt>What works</dt><dd><ul>
+<li><b>One clear tool.</b> "Pitchforks predict price" is simple, visual and teachable, and the chart makes it concrete.</li>
+<li><b>A theme that carries through:</b> "Shopping Spree" live sessions and a "Window Shopping" watchlist make the product memorable.</li>
+<li><b>The lightest checkout on the site:</b> name, email and payment, with no billing address.</li>
+<li><b>A built-in link to 0DTE:</b> one or two bonus 0DTE trades a week.</li>
+</ul></dd>
+<dt>Issues</dt><dd><ul>
+<li><b>The example contradicts itself.</b> It says the pitchfork showed GLD reaching $317 "in the next 3 weeks," then that GLD hit $317 "the next day," then that the pitchfork called it "three weeks before my trade." It also starts with "Gold" at $272 and switches to GLD.</li>
+<li><b>The order form undersells the record.</b> It shows wins of 49%, 84% and 105%. The services page has a 602% winner on TSM and nine triple-digit winners this year. Neither page has a full record with losers.</li>
+<li><b>"80% confidence" with no support.</b> It's the headline claim on both pages, with no record behind it.</li>
+<li><b>Its best hook is missing.</b> The services page sells "high upside, low cost" at about $200 a trade. The order form never mentions cost.</li>
+<li><b>Deliverables don't match.</b> The services page lists a Pitchfork Masterclass that the order form doesn't. The order form lists two bonuses and the 0DTE trades that the services page doesn't.</li>
+<li><b>No guarantee stated,</b> where the other forms offer 14 days, and no day or time given for the live sessions.</li>
+<li><b>A dated example:</b> an April 2025 trade.</li>
+</ul></dd>
+<dt>Fixes</dt><dd><ul>
+<li><b>Replace the GLD story</b> with a recent trade told in the right order: the pitchfork, the entry, the exit, the result.</li>
+<li><b>Publish a record</b> in the 0DTE format and lead with it, the 602% TSM winner included. A record also makes the 80% claim checkable.</li>
+<li><b>Put "about $200 a trade" in the headline area.</b> Low cost is the reason to buy.</li>
+<li><b>One list of deliverables,</b> the same on both pages, and state the guarantee if there is one.</li>
+<li><b>Build Licia's ladder.</b> She writes the free 0DTE Daily and Profits in Pumps, runs the daily charting in 0DTE, and Option Shopper already includes 0DTE trades. Free newsletter, then Option Shopper, then 0DTE is a natural path.</li>
+</ul></dd>
+<dt>Measure</dt><dd>Order-form conversion, and upgrades from 0DTE Daily and Profits in Pumps readers.</dd>
+</dl>
+
+<h4>Trade To Close (Olivia Voz)</h4>
+<dl class="spec">
+<dt>The offer</dt><dd>Olivia trades the last hour of the day, using order imbalance data to find "Bombshell" trades into the close. Four to five trades a week, live Monday to Thursday from 3 to 4 and Friday at noon. $1,997 a year. This is the evergreen order form, separate from the long letter on the Trade To Close site.</dd>
+<dt>What works</dt><dd><ul>
+<li><b>It leads with the real record:</b> every trade from the last 30 days, the one loser included, and the year-to-date total with $1,000 in every trade. It's the only order form that does this.</li>
+<li><b>A strong record to lead with:</b> 11 of 12 winners in the last 30 days, averaging about 56% a trade.</li>
+<li><b>A clear schedule and a distinct identity:</b> the power hour, the final 60 minutes of the day.</li>
+</ul></dd>
+<dt>Issues</dt><dd><ul>
+<li><b>No sales copy.</b> The page repeats the services-page summary twice and goes to checkout. Nothing explains order imbalance data, shows a trade, or uses Olivia on video, though her promo has the best production on the site.</li>
+<li><b>The promise and the record don't match.</b> "Options that rip 100% to 200%" sets an expectation that one of the last 12 trades met. The record is strong on its own terms; the headline makes it look like a miss.</li>
+<li><b>The $100,000-to-$700,000 testimonial</b> runs on both pages, against the honest record right beside it. On the services page it's also pasted twice ("in 6 months.he Alpha").</li>
+<li><b>Thin deliverables:</b> "Trade to Close Classes" and "Trade to Close Training," with no detail.</li>
+<li><b>No guarantee stated,</b> unlike Delta Strike, Ripzone and 0DTE.</li>
+</ul></dd>
+<dt>Fixes</dt><dd><ul>
+<li><b>Keep the record up top and build the page around it:</b> a short video from Olivia, one recent Bombshell trade walked through, and a full value stack.</li>
+<li><b>Match the promise to the record:</b> describe what the service does, fast trades in the final hour, and show the verified record with its period and losses, instead of promising "100% to 200%."</li>
+<li><b>Drop or reframe the testimonial,</b> and fix the duplicate on the services page.</li>
+<li><b>State the guarantee.</b></li>
+<li><b>One Trade To Close price story:</b> $197 a month after a trial, $299 a month on its own site, and $1,997 a year here.</li>
+</ul></dd>
+<dt>Measure</dt><dd>Order-form conversion, trial-to-paid, refund rate.</dd>
+</dl>
+
+<h4>Turbo Income (Hans Albrecht)</h4>
+<dl class="spec">
+<dt>The offer</dt><dd>Hans sells options for income on stable stocks, and when his Market Temperature Indicator (MTI) shows a stock ready to move, he adds a Turbo Trade for the upside. One to two trades a week, a weekly live session on Mondays from 1 to 2, and his free Option Pit Income newsletter. $1,799 a year, shown as 40% off $3,000.</dd>
+<dt>What works</dt><dd><ul>
+<li><b>A distinct audience.</b> Steady income for retirement savings, a different buyer from the fast traders in 0DTE and Trade To Close.</li>
+<li><b>Three clear approaches:</b> weekly income trades, Turbo Trades for upside, and long-term stocks.</li>
+<li><b>A tool members keep:</b> the MTI, added to their own charts.</li>
+<li><b>The most creative guarantee on the site.</b> If Hans doesn't deliver five chances at 100%+ Turbo Trades in a year, or a member is unhappy for any reason, Option Pit pays for a year of another service, such as 0DTE, Option Shopper or Ripzone. It lowers the risk of buying and moves an unhappy member to another trader instead of a refund.</li>
+<li><b>A ladder already in place:</b> the free Option Pit Income newsletter is written by Hans and included in the membership.</li>
+</ul></dd>
+<dt>Issues</dt><dd><ul>
+<li><b>Three different win rates:</b> 91% on the services page, and 93% and 94% on the order form.</li>
+<li><b>An expired date:</b> the value stack includes a "7-Week Live Income Masterclass with Me Starting on April 1."</li>
+<li><b>Anchors that don't agree:</b> the checkout shows $3,000 crossed out, while the letter says the service "could easily have a price tag of $25,000 or more." The stack lists deliverables twice, with no values.</li>
+<li><b>The guarantee isn't in the terms.</b> The checkout disclosure covers renewal and cancellation but not the guarantee the letter promises.</li>
+<li><b>Big unverifiable claims:</b> "$1 billion dollars worth of experience" and "$750 million in cash flow."</li>
+<li><b>A tone that fights the product.</b> The services page sells "steady, reliable"; the letter closes with readers being "led to the slaughter."</li>
+<li><b>Deliverables don't match:</b> the services page lists the Edge Series and a Long-Term Stock Portfolio; the order form lists the masterclass, two reports and the newsletter instead.</li>
+</ul></dd>
+<dt>Fixes</dt><dd><ul>
+<li><b>One win rate,</b> taken from the published record, used everywhere.</li>
+<li><b>Remove the April 1 date,</b> or replace it with a rolling start.</li>
+<li><b>A priced value stack</b> in Ripzone's format, with one anchor.</li>
+<li><b>Put the guarantee in the checkout terms,</b> and test it on other products. "Unhappy? Take a year of another trader instead" keeps the revenue and introduces members to more of Option Pit.</li>
+<li><b>Match the voice to the buyer:</b> calm, retirement-minded and specific, led by the 91% record.</li>
+</ul></dd>
+<dt>Measure</dt><dd>Order-form conversion, guarantee claims and which service they choose, refund rate.</dd>
+</dl>
+
+<h4>Weekly Profit Cycles (Andrew Giovinazzi)</h4>
+<dl class="spec">
+<dt>The offer</dt><dd>Andrew's Two-Way Trades on SPY and the VIX aim for steady gains when the market moves about 2%, with a hedge that pays off on big swings. One trade a week, placed live every Wednesday at 2 ET, plus a Friday portfolio review and a Monday session for new members. $1,799 a year or $499 a quarter.</dd>
+<dt>What works</dt><dd><ul>
+<li><b>The most complete order form on the site:</b> a numbered list of every deliverable, two plans side by side, the guarantee in plain words, and the option to call or check out on the page.</li>
+<li><b>The best onboarding:</b> a Monday class for new members before their first trade, a one-hour getting-started class, and a guide to opening an account.</li>
+<li><b>A schedule people can plan around:</b> trades every Wednesday at 2, placed live in Andrew's own account.</li>
+<li><b>Skin in the game:</b> Andrew says he runs $150,000 of his own money on the strategy.</li>
+<li><b>Member quotes</b> that praise the honesty of the service, which supports CRT.</li>
+<li><b>A quarterly plan,</b> the only one on the site, which lowers the cost of trying it.</li>
+</ul></dd>
+<dt>Issues</dt><dd><ul>
+<li><b>The core statistic changes between pages.</b> The order form says the S&P moves 2% in a month 96% of the time. The services page says SPY moves 2% every two weeks, 96% of the time. The order form's own proof, 104 of the last 110 months, works out to 94.5%.</li>
+<li><b>"As close as we can possibly get to a market certainty"</b> and "the perfect portfolio hedge" cut against CRT.</li>
+<li><b>2025 copy:</b> "In 2025, I am leveraging my $150,000 account to rope in $60,000 to $100,000," trades dated only by month and day, and "the rest of this market downturn." Bonus #2 promises names "at the live session THIS FRIDAY" on an evergreen page.</li>
+<li><b>No published record,</b> though the service keeps a live portfolio. Neither of Andrew's products publishes results.</li>
+<li><b>The guarantee note describes plans that aren't offered:</b> it excludes a monthly plan and covers annual and two-year plans, but the page sells annual and quarterly. Whether quarterly buyers get the guarantee is unclear.</li>
+<li><b>No reason to choose annual.</b> Both plan cards list the same features. Four quarters cost $1,996, so annual saves $197, and the page doesn't say so.</li>
+<li><b>Session details differ:</b> the services page lists one-hour sessions Monday, Wednesday and Friday; the order form lists 30 minutes each.</li>
+<li><b>A placeholder in a testimonial:</b> "Senior developer at Company LLC."</li>
+</ul></dd>
+<dt>Fixes</dt><dd><ul>
+<li><b>One statistic, checked,</b> stated the same way on both pages.</li>
+<li><b>Publish the live portfolio's record</b> in the 0DTE format, and lead with it.</li>
+<li><b>Rewrite the dated lines</b> and the "THIS FRIDAY" bonus as evergreen copy.</li>
+<li><b>Fix the guarantee note</b> to match the plans sold.</li>
+<li><b>Show the annual savings</b> and give annual a feature quarterly doesn't have.</li>
+<li><b>Copy the onboarding to every product.</b> A new-member session and a getting-started class are the cheapest retention tool on the list.</li>
+</ul></dd>
+<dt>Measure</dt><dd>Quarterly-to-annual upgrades, first-trade attendance, renewal rate.</dd>
+</dl>
+
+<h4>The Ceres Club (Andrew Giovinazzi)</h4>
+<dl class="spec">
+<dt>Two paths in</dt><dd>The services page button goes straight to a checkout page with no sales copy. The page reviewed here is a separate, currently running promo for the service.</dd>
+<dt>The offer</dt><dd>Andrew's AI scanner tracks institutional buying across more than 4,000 stocks and alerts members when a stock passes four "Fingerprints" in sequence. Members get a direct login to the scanner, three live portfolios, buy alerts with the exact stock, option and target, a six-session masterclass, and quarterly cigar happy hours. The most expensive product below Trader X.</dd>
+<dt>What works</dt><dd><ul>
+<li><b>The best results section on the site.</b> Four stat tiles for 2026 (about 30 days average hold, +21% average return, 14 trades closed, 93% win rate) and a table of every trade, including a -100% loss on CPNG. The published summary reconciles with the displayed trade table. This is CRT done right, and the model for every other order form.</li>
+<li><b>A tangible product:</b> members log in to the scanner themselves, so they're buying a tool as well as alerts.</li>
+<li><b>A clear mechanism:</b> four Fingerprints that all have to fire in order.</li>
+<li><b>A real premium identity:</b> a club, three portfolios and in-person-style events. It fits the step between core services and Trader X.</li>
+</ul></dd>
+<dt>Issues</dt><dd><ul>
+<li><b>No copy on the evergreen path.</b> A buyer who clicks through from the services page is asked for up to $4,997 on a checkout page with no results, no explanation and no reason to buy. The strongest selling material only exists on the promo.</li>
+<li><b>The promo price isn't framed as a discount.</b> The promo's checkout shows $2,495, half the $4,997 on the services page, and never says so. A crossed-out $4,997 would make the offer clearer and stronger.</li>
+<li><b>A headline deadline that has passed:</b> "Our mission is to 2.5X your wealth by September 19, 2026." It's also the kind of promise CRT avoids.</li>
+<li><b>Backtest presented as live accuracy.</b> The services page labels 97.76% as a backtest from January 2022 to January 2026. The order form says the scanner "has identified explosive growth stocks months before their peak ... with 97% accuracy." The live 2026 record, 93%, is strong enough to lead with.</li>
+<li><b>Examples to check.</b> As far as I know, the RIVN ($10 to $76) and CHWY ($23 to $112) runs don't fit inside the January 2022 to January 2026 backtest window. Worth confirming the dates before they're used again.</li>
+<li><b>The scanner's name is spelled two ways:</b> "Sybil" on the services page, "Sibyl" on the order form.</li>
+<li><b>Live results differ between pages:</b> the services page lists CNH at +14%, the order form at +66.67%, and WIX and GRND appear only on the services page.</li>
+<li><b>Expired and evergreen urgency:</b> a masterclass "starting March 30," and "over 50 stocks in the last week."</li>
+<li><b>No guarantee stated.</b></li>
+</ul></dd>
+<dt>Need from you</dt><dd><span class="fill">FILL IN: the price on the checkout the services button leads to. It didn't render when I loaded the page.</span></dd>
+<dt>Fixes</dt><dd><ul>
+<li><b>Point the services button to an evergreen version of the promo,</b> with the results table, the four Fingerprints and the value stack, instead of a bare checkout.</li>
+<li><b>Show the promo price against $4,997,</b> so the discount does its job, after confirming both prices are current and apply to the same offer.</li>
+<li><b>Replace the September 2026 mission</b> with the live 2026 record, verified, with the sample size and the loss shown.</li>
+<li><b>Label the backtest as a backtest</b> wherever it appears, and use examples from inside its window.</li>
+<li><b>One spelling of the scanner's name,</b> one set of live results, and a rolling start for the masterclass.</li>
+<li><b>Use this results section as the template</b> for every order form: stat tiles plus a full trade table.</li>
+</ul></dd>
+<dt>Measure</dt><dd>Order-form conversion, upgrades from core services, renewal rate.</dd>
+</dl>
+
+<h4>Capitol Gains (Frank Gregory and Andrew Giovinazzi)</h4>
+<dl class="spec">
+<dt>The offer</dt><dd>Frank finds companies set to win government contracts by reading the filings; Andrew structures the options trade. Weekly live session on Tuesdays at 2. $1,799 a year or $499 a quarter.</dd>
+<dt>What works</dt><dd><ul>
+<li><b>A theme no other service has:</b> government contracts and defense spending.</li>
+<li><b>A clear division of labor:</b> Frank finds the story, Andrew builds the trade.</li>
+<li><b>A memorable hook</b> on the services page: the 247-page documents Wall Street never opens.</li>
+<li><b>A concrete story:</b> the RCAT drone contract, the stock up 78% in five days, and the calls from $0.05 to $2.75.</li>
+<li><b>A quarterly plan</b> alongside annual.</li>
+</ul></dd>
+<dt>Issues</dt><dd><ul>
+<li><b>The order form is a short letter and a checkout.</b> No price in the copy, no list of what's included, no record, no guarantee, and no mention of the Tuesday live session.</li>
+<li><b>The product name is misspelled at checkout:</b> "Capital Gains" instead of Capitol Gains.</li>
+<li><b>Copy that implies inside information:</b> "Washington's Secrets," "insider-feel," and connections to "military officials to Secret Service members." For a trading service, that's a compliance risk.</li>
+<li><b>One outlier as the whole pitch.</b> Both pages lead with the 5,400% RCAT trade; the record shows a more typical range, including a -44.4% loss last month.</li>
+<li><b>Frank's background differs by page:</b> over a decade working with defense contractors and Pentagon procurement on the services page; a "Wall Street/K Street expert" with a "myriad of connections" on the order form.</li>
+<li><b>Price framing:</b> the services page shows "Regular Price: $2,999" crossed out with no sale price beside it.</li>
+<li><b>Dated and loose copy:</b> "Back in November," with no year, and "Frank and Andrew's are zeroing in."</li>
+</ul></dd>
+<dt>Fixes</dt><dd>See Priority 3: reposition on public documents, rebuild the order form on the full template, lead with the record, and run promos on Washington's calendar. Fix the checkout name and show the sale price beside the $2,999.</dd>
+</dl>
+
+<h4>Special Situations (the desk, led on this promo by Garrett Baldwin)</h4>
+<dl class="spec">
+<dt>The offer</dt><dd>Event-driven options trades from the whole desk: takeovers, earnings, the Fed, IPOs. Three to five trades a month, text and email alerts, a weekly live session and a live dashboard. First month $17, then $49 a month, with a 14-day money-back guarantee. The promo reviewed here introduces Garrett Baldwin around the SpaceX IPO.</dd>
+<dt>What works</dt><dd><ul>
+<li><b>The best-written sales copy on the site.</b> Short sentences, one idea at a time, a clear argument, and a trade with a stated exit "where he admits he's wrong."</li>
+<li><b>Careful disclosure:</b> "Not every trade is a winner," "Results are not typical," and past-performance lines next to each claim.</li>
+<li><b>It answers the cost objection:</b> "A few hundred dollars. Not hedge fund money," with a real example of about $540 in.</li>
+<li><b>The desk as the product:</b> six traders with roles, plus an FAQ that handles the common questions.</li>
+<li><b>An event-driven model,</b> which gives the marketing calendar a promo every time a big event is scheduled.</li>
+</ul></dd>
+<dt>Issues</dt><dd><ul>
+<li><b>Internal review notes appear in the page text:</b> "VERIFY: confirm Garrett's bio," "SUBSTANTIATE: the 'more than 1,500%' claim," "CLEAR: the 38% gold result came from a different newsletter," "CONFIRM: testimonials ... still approved for reuse," and others. If these show on the live page, readers can see that claims weren't checked before publishing. If so, it's the first fix I'd make.</li>
+<li><b>The offer price doesn't match the checkout:</b> "First month $17" throughout, but the checkout total is $49.00, then $49 a month. The same problem as Ripzone.</li>
+<li><b>An event that has passed:</b> the page says the SpaceX IPO "starts trading" today and the trade comes out "Tuesday, June 16."</li>
+<li><b>Winners only.</b> "24 winning trades since September," with no count of losers. The Ticker Highlight Show, at the same price, shows every trade.</li>
+<li><b>Two different desks:</b> the services page lists Frank, Mark, Hans and Andrew; the promo leads with Garrett and adds Licia and Tim, without Frank.</li>
+<li><b>A third number for the team's experience:</b> "nearly 100 years," beside the homepage's "combined century" and "over 150 years" elsewhere.</li>
+</ul></dd>
+<dt>Fixes</dt><dd><ul>
+<li><b>Remove the review notes today</b> and complete the checks they ask for.</li>
+<li><b>Make the checkout charge $17</b> for the first month, or change the offer.</li>
+<li><b>Retire or refresh the SpaceX promo,</b> and keep its structure as the template for the next event.</li>
+<li><b>Show every trade,</b> losers included, in the Ticker Highlight Show format.</li>
+<li><b>One roster</b> for the desk, the same on the services page and every promo.</li>
+</ul></dd>
+<dt>Measure</dt><dd>Conversion and revenue per promo, month-two retention, refund rate.</dd>
+</dl>
+
+<div class="callout"><b>Two $49 products from the same desk.</b> The Ticker Highlight Show and Special Situations are both $49 a month and both multi-trader. Without a clear difference, they compete for the same buyer. One option: the Ticker Highlight Show stays the always-on front end, one trade a week, and Special Situations becomes the event-driven promo vehicle, launched around each big catalyst, with an upgrade path into the core services from both.</div>
+
+<div class="fill">FILL IN: how Option Pit sees the two $49 products today, and whether either one is meant to be the main front end.</div>
+
+<h4>Game Plan (Olivia Voz)</h4>
+<p><a target="_blank" rel="noopener" href="https://join.optionpit.com/products/game-plan-monthly-vsl">See the order form</a></p>
+<p>The format I'd make the standard: video first, a "day in the life" timeline (alert at 8:57am, trade live at 10:45, payout at 11:05), a clear list of all ten deliverables, and tiers that anchor well (Silver $249, Gold $599, Platinum $1,999, against a $5,988 annual value).</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th>Issue</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Long scroll before the price appears</td>
+<td>A sticky "See the plans" button or a jump link to The Deal</td>
+</tr>
+<tr>
+<td>The "Your spot is reserved" countdown sits at 00:00 once it expires, while the offer stays open</td>
+<td>Give the timer an expired state, such as a new message or a reset</td>
+</tr>
+<tr>
+<td>Strong income claims: "32X in a year," $5,000 to $164,643</td>
+<td>Bring in line with CRT</td>
+</tr>
+<tr>
+<td>Platinum is $1,999 a year here; the Trade To Close site lists Game Plan SPY at $3,999</td>
+<td>Confirm whether that's intentional channel pricing</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Case study: the Olivia Voz video promo</h3>
+<p><a target="_blank" rel="noopener" href="https://join.optionpitreport.com/gme-vsl/?utm_source=iopovgme&amp;utm_medium=w&amp;utm_campaign=gmeinternalvsl&amp;utm_content=wall216-million-reasons-v1-de">Watch the promo</a></p>
+<p>The production quality is strong, and the promo still hasn't performed. That makes it a useful case study. Without the funnel data I can't say why it underperformed; my working hypothesis is that the structure around the video matters more than the production, and each possible cause can be measured and tested.</p>
+<h4>Breakouts to pull first</h4>
+<p>The biggest drop between two stages shows where to start.</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th>Stage</th>
+<th>Metric</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Traffic</td>
+<td>Visits by source: house list, affiliates, paid</td>
+<td><span class="fill">FILL IN</span></td>
+</tr>
+<tr>
+<td>Play</td>
+<td>Share of visitors who press play</td>
+<td><span class="fill">FILL IN</span></td>
+</tr>
+<tr>
+<td>Watch</td>
+<td>Watch-through at 25, 50 and 75%</td>
+<td><span class="fill">FILL IN</span></td>
+</tr>
+<tr>
+<td>Offer</td>
+<td>Share of viewers who reach the offer reveal</td>
+<td><span class="fill">FILL IN</span></td>
+</tr>
+<tr>
+<td>Click</td>
+<td>Clicks to the Game Plan order form</td>
+<td><span class="fill">FILL IN</span></td>
+</tr>
+<tr>
+<td>Order</td>
+<td>Order-form conversion and the Silver, Gold and Platinum mix</td>
+<td><span class="fill">FILL IN</span></td>
+</tr>
+<tr>
+<td>After</td>
+<td>Refunds and first renewals</td>
+<td><span class="fill">FILL IN</span></td>
+</tr>
+</tbody>
+</table></div>
+<h4>What to keep</h4>
+<ul>
+<li><strong>Production:</strong> on location, B-roll, polished lower-thirds, animations and captions.</li>
+<li><strong>A story lead:</strong> Olivia lost a high-paying job to AI, and the promo takes her from fearing it to profiting from it.</li>
+<li><strong>Education:</strong> visuals that make high-level concepts easy to grasp.</li>
+<li><strong>Community proof:</strong> her livestream and chat, with members posting results.</li>
+</ul>
+<h4>Possible causes to test</h4>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th>Possible cause</th>
+<th>What I'd test</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No way to act until the very end</td>
+<td>A button that appears once the offer is introduced, plus "skip to the offer"</td>
+</tr>
+<tr>
+<td>No written version</td>
+<td>Test a text sales letter on the same page for readers who won't watch</td>
+</tr>
+<tr>
+<td>No exit pop-up</td>
+<td>Offer a free newsletter or a shorter cut on exit</td>
+</tr>
+<tr>
+<td>Income-style testimonials ("$4,599 in deposits") invite skepticism</td>
+<td>Lead with the honest proof already in it: 88% hit rate, 67% average payout, losers counted</td>
+</tr>
+<tr>
+<td>The tracking tags mark it "internal," so it may have reached only the house list</td>
+<td>Test it with affiliate or paid traffic before judging the creative</td>
+</tr>
+<tr>
+<td>The player's settings menu is cut off</td>
+<td>Fix the player sizing</td>
+</tr>
+</tbody>
+</table></div>
+<h4>Leads to test</h4>
+<p>The first 60 to 90 seconds can change while the rest stays the same, which makes lead tests the cheapest way to lift a VSL.</p>
+<ol>
+<li><strong>Promise:</strong> "If just two minutes of your morning could add six figures to your net worth every year, would you do it?"</li>
+<li><strong>Proof:</strong> "While the S&amp;P moved less than 1% on the day, we made 90% in 25 minutes."</li>
+<li><strong>Proclamation:</strong> "One of the greatest wealth generators Wall Street has ever seen."</li>
+<li><strong>Big idea:</strong> "We're past getting in on the ground floor of AI. Now we need AI to use AI."</li>
+</ol>
+<h4>Break it out into a campaign</h4>
+<ul>
+<li><strong>Short-form cuts:</strong> each lead becomes a 60 to 90 second video with its own offer, made for one channel.</li>
+<li><strong>A traditional VSL version</strong> of the same story, to test format against format.</li>
+<li><strong>A written version</strong> for readers and for email teasers.</li>
+</ul>
+</section><section class="sec"><p class="kicker">Detail C</p><h2 id="kpis">The KPI dashboard</h2>
+<p>What I'd track daily and weekly as PM, by area. The current figures in the table (renewals of 50 to 70%, refunds of 10 to 12%, about 1.5 webinars a month) are as discussed on our calls; I'd confirm their source, period, and whether they're company-wide or by product.</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th>Area</th>
+<th>Daily or weekly KPIs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Acquisition</td>
+<td>New leads and cost per lead, signup-to-confirmed rate, CPA and EPC by partner, webinar registrations and show-up rate</td>
+</tr>
+<tr>
+<td>Conversion</td>
+<td>Order-form conversion by layout, average order value, upsell take rate, trial-to-paid, sales by franchise</td>
+</tr>
+<tr>
+<td>Video</td>
+<td>Play rate, watch-through to the offer, conversion by lead variant</td>
+</tr>
+<tr>
+<td>Retention</td>
+<td>Renewal rate by product (now 50 to 70%), refund rate by offer (now 10 to 12%), churn, chargebacks</td>
+</tr>
+<tr>
+<td>Ladder</td>
+<td>Entry-to-core upgrade rate within 90 days, credit redemption, name-your-price average and upgrade rate</td>
+</tr>
+<tr>
+<td>Engagement</td>
+<td>Open, click and click-to-open rates, live session attendance, chat activity</td>
+</tr>
+<tr>
+<td>Production</td>
+<td>Promos, clips and webinars shipped against the calendar (webinars: 1.5 a month now, target 2), asset turnaround time</td>
+</tr>
+<tr>
+<td>Economics</td>
+<td>Daily gross revenue by franchise, LTV against CAC, payback period</td>
+</tr>
+</tbody>
+</table></div>
+<div class="fill">FILL IN: the numbers Hannah checks every day, so the dashboard starts from what the team already tracks.</div>
+
+</section><section class="sec"><p class="kicker">Detail D</p><h2 id="first90">How I'd start: the first 90 days</h2>
+<div class="cards3">
+<div><small>Days 1 to 30</small><h4>Learn the business and fix the leaks</h4><p>Validate the product lineup, current metrics, customer segments, marketing calendar and team workflow. Identify and prioritize urgent checkout, offer and lead-capture issues. Establish a baseline for every product.</p></div>
+<div><small>Days 31 to 60</small><h4>Launch the first tests</h4><p>Run the 0DTE order form test and a first cross-product promotion test, using an existing customer touchpoint. Apply the Voz findings to a new promotional test. Establish a repeatable campaign and production workflow with the analysts.</p></div>
+<div><small>Days 61 to 90</small><h4>Scale what works, plan the next quarter</h4><p>Review the results, expand the tests that worked, write the messaging and campaign plan for each product, and build next quarter's roadmap with the team.</p></div>
+</div>
+</section><section class="sec"><p class="kicker">Detail E</p><h2 id="appendix">Quick fixes and open questions</h2>
+<h3>Quick fixes</h3>
+<p>Small items, each a few minutes to fix.</p>
+<ul>
+<li><strong>Special Situations (urgent if confirmed live):</strong> internal review notes ("VERIFY," "SUBSTANTIATE," "CLEAR," "CONFIRM") appear in the page text I copied, and the checkout I saw showed $49 against a $17 first-month offer.</li>
+<li><strong>Ripzone price (urgent if confirmed live):</strong> the order form advertises $2,499 a year; the checkout I saw showed $3,999.</li>
+<li><strong>Ceres Club services button:</strong> it goes to a checkout page with no sales copy.</li>
+<li><strong>Year-to-date labels:</strong> Delta Strike and Trade To Close show results labeled "2025 YTD." If these are this year's numbers, the label is a year off; if not, the record is a year old.</li>
+<li><strong>Trade To Close services page:</strong> "The Alpha" is pasted twice ("in 6 months.he Alpha").</li>
+<li><strong>Turbo Income order form:</strong> the masterclass is still listed as "Starting on April 1," and "Meta, Netflix NVO" is missing a comma.</li>
+<li><strong>"Last 30 days" lists look stale:</strong> most end November 19 to 21, and Turbo Income's latest trade is November 4. Worth confirming how often they're updated.</li>
+<li><strong>Weekly Profit Cycles order form:</strong> a testimonial reads "Senior developer at Company LLC," "jave" should be "have," and the guarantee note mentions monthly and two-year plans that aren't offered.</li>
+<li><strong>Ceres Club:</strong> the scanner is "Sybil" on the services page and "Sibyl" on the order form; the headline deadline (September 19, 2026) and the masterclass start (March 30) have passed.</li>
+<li><strong>Ticker Highlight Show:</strong> the track record ends October 13; the RDDT walkthrough ($5.20 to $9.95, +91%) doesn't match the table (+100%); the services page lists a 15-minute show as "a single hour" and cuts off at "plus alerts fro."</li>
+<li><strong>Services page:</strong> Project Next and Alpha AI are listed with no way to buy.</li>
+<li><strong>Capitol Gains:</strong> the checkout calls it "Capital Gains"; the services page shows "Regular Price: $2,999" crossed out with no sale price; "Frank and Andrew's are zeroing in."</li>
+<li><strong>0DTE order form:</strong> the guarantee says "If you join Weekly Profit Cycles," which is the wrong product. "Flush out market direction" should be "flesh out," and the 43% statistic appears twice.</li>
+<li><strong>Experience claims don't match:</strong> the homepage says a "combined century" of trading experience; the 0DTE Daily footer says "over 150 years"; the Special Situations promo says "nearly 100 years."</li>
+<li><strong>Footer date:</strong> the 0DTE Daily footer still reads © 2025.</li>
+<li><strong>Navigation typo:</strong> "Id' Trade That" should be "I'd Trade That."</li>
+<li><strong>Trade To Close order form:</strong> a heading appears twice ("And I Wanted To Be Sure To Build Something That is PERFECT For"), and "Three Explosive Trading Strategy" should be plural.</li>
+<li><strong>Delta Strike order form:</strong> the copy still talks about a "massive resurgence in 2024" and the MAG 7, and has typos: "53%%," "43%%," "led to of 71%" and "deal Tesla was making."</li>
+<li><strong>Newsletter lists don't match:</strong> the 0DTE page lists Power Income, Trader's Edge and Option Pit Crypto; the main list doesn't.</li>
+<li><strong>Trade To Close pricing differs by page:</strong> $197 a month after the trial, $299 a month on its own site, $1,997 a year on Option Pit.</li>
+</ul>
+<h3>Open questions</h3>
+<ul>
+<li>How has the name-your-price checkout performed?</li>
+<li>How do Trader X calls convert from application to sale?</li>
+<li>Is the Retreat Olivia's Game Plan event only, or Option Pit-wide?</li>
+<li>Do VSLs live on optionpitreport.com on purpose?</li>
+<li>Does State of the Market still exist, given the broken link?</li>
+</ul>
+<div class="fill">FILL IN: cross off anything answered on the calls.</div>
+
+<div class="fill">BEFORE SENDING: recheck every date and figure against the live pages. In particular: the Ticker Highlight Show record's cutoff date, the 0DTE triple-digit count and its period, Capitol Gains' "2025 YTD" figure, both Ceres Club prices, the Ripzone and Special Situations checkouts, and the source of the renewal and refund figures.</div></section></main>
+</body></html>
